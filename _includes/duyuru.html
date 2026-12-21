@@ -1,0 +1,8 @@
+<article class="duyuru{% if include.d.one_cikan %} one-cikan{% endif %}" id="d-{{ include.d.id }}">
+  <time datetime="{{ include.d.tarih }}">{{ include.d.tarih | date: "%d.%m.%Y" }}</time>
+  <h3>{{ include.d.baslik | escape }}</h3>
+  <div class="duyuru-metin">{{ include.d.metin | markdownify }}</div>
+  {%- if include.d.link and include.d.link != "" %}
+  <a class="duyuru-link" href="{{ include.d.link | escape }}">{% if include.d.link_metni != "" %}{{ include.d.link_metni | escape }}{% else %}Devamı{% endif %} →</a>
+  {%- endif %}
+</article>

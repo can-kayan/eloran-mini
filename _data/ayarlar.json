@@ -1,0 +1,19 @@
+{
+  "uygulama_adi": "Eloran Mini",
+  "magaza_basligi": "Eloran Mini: Randevu Defteri",
+  "slogan": "Randevu defterin artık cebinde",
+  "alt_slogan": "Tek başına çalışan berber, kuaför ve güzellik uzmanları için randevu defteri. Müşterine WhatsApp'tan tek dokunuşla hatırlat, kazancını gör. Üyelik yok, internet gerekmez, abonelik yok.",
+  "play_url": "https://play.google.com/store/apps/details?id=com.randevudefteri.app",
+  "play_yayinda": false,
+  "appstore_url": "",
+  "appstore_yayinda": false,
+  "eloran_url": "https://eloran.app",
+  "destek_eposta": "",
+  "gelistirici_adi": "",
+  "ucretsiz_limit": "100",
+  "deneme_gun": "14",
+  "pro_fiyat": "799 TL",
+  "pro_lansman_fiyat": "499 TL",
+  "lansman_aktif": true,
+  "son_guncelleme": "21 Aralık 2026"
+}

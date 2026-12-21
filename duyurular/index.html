@@ -1,0 +1,13 @@
+---
+layout: default
+baslik: Duyurular
+aciklama: Eloran Mini'deki yenilikler ve duyurular.
+---
+{%- assign aktif = site.data.duyurular | where: "aktif", true | sort: "tarih" | reverse -%}
+<section class="kap metin-sayfa">
+  <h1>Duyurular</h1>
+  {%- if aktif.size == 0 %}<p>Şimdilik duyuru yok.</p>{% endif %}
+  <div class="duyurular tek">
+    {%- for d in aktif %}{% include duyuru.html d=d %}{% endfor %}
+  </div>
+</section>

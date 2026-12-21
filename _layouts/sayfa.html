@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article class="kap metin-sayfa">
+  <h1>{{ page.baslik }}</h1>
+  {%- if page.guncelleme %}<p class="tarih">Son güncelleme: {{ page.guncelleme }}</p>{% endif %}
+  {{ content }}
+</article>

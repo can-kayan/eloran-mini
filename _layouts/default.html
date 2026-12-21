@@ -1,0 +1,56 @@
+{%- assign a = site.data.ayarlar -%}
+{%- capture baslik -%}{% if page.baslik %}{{ page.baslik }} · {{ a.uygulama_adi }}{% elsif page.title %}{{ page.title }}{% else %}{{ a.magaza_basligi }}{% endif %}{%- endcapture -%}
+{%- capture aciklama -%}{% if page.aciklama %}{{ page.aciklama }}{% else %}{{ site.description }}{% endif %}{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ baslik | strip }}</title>
+<meta name="description" content="{{ aciklama | strip | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta name="theme-color" content="#1F3D36">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'self'">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ baslik | strip | escape }}">
+<meta property="og:description" content="{{ aciklama | strip | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/ikon-512.png' | absolute_url }}">
+<meta property="og:locale" content="tr_TR">
+<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/assets/img/ikon-512.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/ikon-512.png' | relative_url }}" alt="" width="36" height="36"><span>Eloran <b>Mini</b></span></a>
+    <nav aria-label="Ana menü">
+      <a href="{{ '/#ozellikler' | relative_url }}">Özellikler</a>
+      <a href="{{ '/#fiyat' | relative_url }}">Fiyat</a>
+      {%- assign menu = site.sayfalar | where: "menude", true | sort: "sira" -%}
+      {%- for s in menu %}<a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.menu_adi | default: s.baslik }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="icerik">
+{{ content }}
+</main>
+<footer class="alt">
+  <div class="kap alt-ic">
+    <div>
+      <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/ikon-512.png' | relative_url }}" alt="" width="32" height="32"><span>Eloran <b>Mini</b></span></a>
+      <p>Tek başına çalışanlar için randevu defteri.<br>Ekibin mi var? <a href="{{ a.eloran_url }}">Eloran'ı incele</a></p>
+    </div>
+    <nav aria-label="Alt menü">
+      {%- assign alt = site.sayfalar | where: "altbilgide", true | sort: "sira" -%}
+      {%- for s in alt %}<a href="{{ s.url | relative_url }}">{{ s.menu_adi | default: s.baslik }}</a>{% endfor %}
+      <a href="{{ '/duyurular/' | relative_url }}">Duyurular</a>
+    </nav>
+  </div>
+  <div class="kap telif">© {{ 'now' | date: "%Y" }} Eloran · Bu site çerez ve izleme kodu kullanmaz.</div>
+</footer>
+</body>
+</html>

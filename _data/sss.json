@@ -1,0 +1,8 @@
+[
+  { "soru": "Eloran Mini ücretli mi?", "cevap": "Ücretsiz sürümle ayda 100 randevuya kadar kullanabilirsin. İlk 14 gün tüm Pro özellikleri ücretsiz açık. Daha fazlası için Pro'yu bir kez satın alırsın; abonelik yok." },
+  { "soru": "İnternet ya da üyelik gerekiyor mu?", "cevap": "Hayır. Uygulama tamamen telefonunda çalışır, hesap açman gerekmez." },
+  { "soru": "Müşterilerimin bilgileri nerede saklanıyor?", "cevap": "Yalnızca senin telefonunda. Hiçbir sunucuya gönderilmez; biz de göremeyiz. Telefon değiştirirken yedek dosyasıyla taşırsın." },
+  { "soru": "WhatsApp mesajları otomatik mi gidiyor?", "cevap": "Hayır. Uygulama mesajı hazırlar ve WhatsApp'ı açar, gönder tuşuna sen basarsın. Böylece mesaj kendi numarandan gider ve ek ücret yoktur." },
+  { "soru": "Ekibim var, birden fazla çalışanla kullanabilir miyim?", "cevap": "Eloran Mini tek başına çalışanlar için tasarlandı. Ekipli işletmeler için çalışan panelleri olan Eloran'ı öneriyoruz." },
+  { "soru": "Pro satın alımımı yeni telefona taşıyabilir miyim?", "cevap": "Evet. Aynı Google hesabıyla giriş yaptığın telefonda Pro ekranındaki \"Satın alımı geri yükle\" düğmesiyle Pro yeniden açılır." }
+]
