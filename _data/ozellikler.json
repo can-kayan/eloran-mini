@@ -1,8 +1,38 @@
 [
-  { "ikon": "📅", "baslik": "Günün randevuları tek ekranda", "metin": "Hizmeti ve saati seç, randevu saniyeler içinde hazır. Dolu saatler kapalı görünür, çakışan randevuyu uygulama yakalar.", "pro": false },
-  { "ikon": "💬", "baslik": "Tek dokunuşla WhatsApp hatırlatma", "metin": "Hazır mesaj kendi WhatsApp'ından gider. SMS paketi yok, ek ücret yok. \"Hepsini sırayla gönder\" ile yarının tüm müşterilerine bir dakikada hatırlat.", "pro": false },
-  { "ikon": "👤", "baslik": "Her müşterinin geçmişi ve notu", "metin": "Kaç kez geldi, ne yaptırdı, ne harcadı, kaç kez gelmedi. Boya numarası, kesim şekli, alerji gibi notlar müşterinin kartında.", "pro": false },
-  { "ikon": "💰", "baslik": "Ne kazandığını her gün bil", "metin": "Günlük, haftalık ve aylık kazanç; gelen, gelmeyen ve iptal edilen randevular. Pro ile hizmet bazında kazanç raporu.", "pro": false },
-  { "ikon": "🔁", "baslik": "Kaybolan müşteriyi geri çağır", "metin": "Uzun süredir uğramayan düzenli müşterilerini listeler, hazır mesajla geri çağırırsın.", "pro": true },
-  { "ikon": "🔒", "baslik": "Veriler senin telefonunda", "metin": "Üyelik ve internet gerekmez, reklam yok. Müşteri bilgileri hiçbir sunucuya gönderilmez. Parmak izi kilidi ve tek dokunuşla yedek.", "pro": false }
+  {
+    "ikon": "takvim",
+    "baslik": "Günün randevuları tek ekranda",
+    "metin": "Hizmeti ve saati seç, randevu saniyeler içinde hazır. Dolu saatler kapalı görünür, çakışan randevuyu uygulama yakalar.",
+    "pro": false
+  },
+  {
+    "ikon": "mesaj",
+    "baslik": "Tek dokunuşla WhatsApp hatırlatma",
+    "metin": "Hazır mesaj kendi WhatsApp'ından gider. SMS paketi yok, ek ücret yok. \"Hepsini sırayla gönder\" ile yarının tüm müşterilerine bir dakikada hatırlat.",
+    "pro": false
+  },
+  {
+    "ikon": "kisi",
+    "baslik": "Her müşterinin geçmişi ve notu",
+    "metin": "Kaç kez geldi, ne yaptırdı, ne harcadı, kaç kez gelmedi. Boya numarası, kesim şekli, alerji gibi notlar müşterinin kartında.",
+    "pro": false
+  },
+  {
+    "ikon": "para",
+    "baslik": "Ne kazandığını her gün bil",
+    "metin": "Günlük, haftalık ve aylık kazanç; gelen, gelmeyen ve iptal edilen randevular. Pro ile hizmet bazında kazanç raporu.",
+    "pro": false
+  },
+  {
+    "ikon": "geri",
+    "baslik": "Kaybolan müşteriyi geri çağır",
+    "metin": "Uzun süredir uğramayan düzenli müşterilerini listeler, hazır mesajla geri çağırırsın.",
+    "pro": true
+  },
+  {
+    "ikon": "kilit",
+    "baslik": "Veriler senin telefonunda",
+    "metin": "Üyelik ve internet gerekmez, reklam yok. Müşteri bilgileri hiçbir sunucuya gönderilmez. Parmak izi kilidi ve tek dokunuşla yedek.",
+    "pro": false
+  }
 ]

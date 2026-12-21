@@ -10,15 +10,15 @@ layout: default
 <section class="hero">
   <div class="kap hero-ic">
     <div class="hero-metin">
-      <p class="ust-etiket">Berber · Kuaför · Güzellik uzmanı</p>
+      <p class="ust-etiket">Eloran ailesinden · Berber, kuaför, güzellik uzmanı</p>
       <h1>{{ a.slogan }}</h1>
       <p class="buyuk">{{ a.alt_slogan }}</p>
       {% include magaza.html %}
       <p class="kucuk">{{ a.deneme_gun }} gün tüm özellikler ücretsiz. Sonra ayda {{ a.ucretsiz_limit }} randevuya kadar ücretsiz.</p>
     </div>
-    <div class="hero-gorsel" aria-hidden="true">
-      <img class="tel tel-arka" src="{{ '/assets/img/ekran-3.webp' | relative_url }}" alt="" width="425" height="655">
-      <img class="tel tel-on" src="{{ '/assets/img/ekran-1.webp' | relative_url }}" alt="" width="425" height="655">
+    <div class="hero-gorsel">
+      <div class="tel-arka">{% include tel-kazanc.html %}</div>
+      <div class="tel-on">{% include tel-ajanda.html %}</div>
     </div>
   </div>
 </section>
@@ -32,10 +32,11 @@ layout: default
 
 <section id="ozellikler" class="kap blok">
   <h2>Kâğıt defterin yaptığı her şey, fazlasıyla</h2>
+  <p class="alt-baslik">Eloran'ın işletmeler için geliştirdiği randevu deneyimi, tek başına çalışanlar için sadeleştirildi.</p>
   <div class="izgara">
     {%- for o in site.data.ozellikler %}
     <div class="kart">
-      <div class="ikon" aria-hidden="true">{{ o.ikon }}</div>
+      <div class="ikon" aria-hidden="true">{% include ikon.html ad=o.ikon %}</div>
       <h3>{{ o.baslik | escape }}{% if o.pro %} <span class="rozet">Pro</span>{% endif %}</h3>
       <p>{{ o.metin | escape }}</p>
     </div>
@@ -44,15 +45,19 @@ layout: default
 </section>
 
 <section class="koyu">
-  <div class="kap galeri">
-    <figure><img src="{{ '/assets/img/ekran-1.webp' | relative_url }}" alt="WhatsApp hatırlatma mesajı örneği" width="425" height="655" loading="lazy"><figcaption>Hazır mesaj kendi WhatsApp'ından gider</figcaption></figure>
-    <figure><img src="{{ '/assets/img/ekran-2.webp' | relative_url }}" alt="Müşteri kartı: ziyaret, harcama ve not" width="425" height="655" loading="lazy"><figcaption>Her müşterinin geçmişi ve notu</figcaption></figure>
-    <figure><img src="{{ '/assets/img/ekran-3.webp' | relative_url }}" alt="Aylık kazanç ekranı" width="425" height="655" loading="lazy"><figcaption>Ne kazandığını her gün bil</figcaption></figure>
+  <div class="kap">
+    <h2>Bir bakışta Eloran Mini</h2>
+    <div class="galeri">
+      <figure>{% include tel-ajanda.html %}<figcaption><b>Günün ajandası</b>Randevular, beklenen ve kazanılan tek ekranda</figcaption></figure>
+      <figure>{% include tel-whatsapp.html %}<figcaption><b>WhatsApp hatırlatma</b>Hazır mesaj kendi numarandan, SMS ücreti yok</figcaption></figure>
+      <figure>{% include tel-kazanc.html %}<figcaption><b>Kazanç raporu</b>Ne kazandığını ve hangi hizmetin getirdiğini gör</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <section id="fiyat" class="kap blok">
   <h2>Abonelik yok. Bir kere öde, hep senin.</h2>
+  <p class="alt-baslik">Ücretsiz başla, işin büyüyünce Pro'ya bir kez geç.</p>
   <div class="fiyatlar">
     <div class="fiyat">
       <h3>Ücretsiz</h3>
@@ -96,6 +101,7 @@ layout: default
 
 <section id="sss" class="kap blok dar">
   <h2>Sık sorulanlar</h2>
+  <p class="alt-baslik">Aklına takılan başka bir şey varsa <a href="{{ '/destek/' | relative_url }}">bize yaz</a>.</p>
   {%- for s in site.data.sss %}
   <details><summary>{{ s.soru | escape }}</summary><p>{{ s.cevap | escape }}</p></details>
   {%- endfor %}
