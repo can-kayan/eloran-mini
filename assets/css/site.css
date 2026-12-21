@@ -21,6 +21,7 @@ h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin:0 0 .6rem}
 .ust{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--cizgi)}
 .ust-ic{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--lacivert);font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.logo img{width:40px;height:40px}
 .logo b{background:var(--acik);color:var(--mavi);padding:1px 9px;border-radius:999px;font-size:.85em;margin-left:2px}
 .ust nav{display:flex;gap:2px;flex-wrap:wrap}
 .ust nav a{text-decoration:none;color:var(--yazi);padding:8px 13px;border-radius:999px;font-size:.95rem;font-weight:500}
