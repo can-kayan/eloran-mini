@@ -1,8 +1,11 @@
-<article class="duyuru{% if include.d.one_cikan %} one-cikan{% endif %}" id="d-{{ include.d.id }}">
-  <time datetime="{{ include.d.tarih }}">{{ include.d.tarih | date: "%d.%m.%Y" }}</time>
-  <h3>{{ include.d.baslik | escape }}</h3>
-  <div class="duyuru-metin">{{ include.d.metin | markdownify }}</div>
-  {%- if include.d.link and include.d.link != "" %}
-  <a class="duyuru-link" href="{{ include.d.link | escape }}">{% if include.d.link_metni != "" %}{{ include.d.link_metni | escape }}{% else %}Devamı{% endif %} →</a>
+{%- assign d = include.d -%}{%- assign m = site.data.metinler -%}{%- assign dil = page.dil | default: "tr" -%}
+{%- if dil == "en" %}{% assign d_baslik = d.baslik_en %}{% assign d_metin = d.metin_en %}{% assign d_yazi = d.link_metni_en %}
+{%- else %}{% assign d_baslik = d.baslik %}{% assign d_metin = d.metin %}{% assign d_yazi = d.link_metni %}{% endif -%}
+<article class="duyuru{% if d.one_cikan %} one-cikan{% endif %}" id="d-{{ d.id }}">
+  <time datetime="{{ d.tarih }}">{% if dil == "en" %}{{ d.tarih | date: "%-d %B %Y" }}{% else %}{{ d.tarih | date: "%d.%m.%Y" }}{% endif %}</time>
+  <h3>{{ d_baslik | escape }}</h3>
+  <div class="duyuru-metin">{{ d_metin | markdownify }}</div>
+  {%- if d.link and d.link != "" %}
+  <a class="duyuru-link" href="{{ d.link | escape }}">{% if d_yazi and d_yazi != "" %}{{ d_yazi | escape }}{% else %}{{ m.duyuru_devam[dil] | escape }}{% endif %} →</a>
   {%- endif %}
 </article>

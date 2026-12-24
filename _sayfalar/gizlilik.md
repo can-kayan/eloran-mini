@@ -5,25 +5,48 @@ aciklama: Eloran Mini uygulamasının ve mini.eloran.app sitesinin gizlilik poli
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 21 Aralık 2026
+guncelleme: 24 Aralık 2026
 korumali: true
+karsilik: /en/privacy/
 ---
 {% assign a = site.data.ayarlar %}
 Bu politika, **{{ a.magaza_basligi }}** mobil uygulamasının ("uygulama") ve **mini.eloran.app** sitesinin hangi bilgileri nasıl işlediğini açıklar. Uygulamayı geliştiren ve yayınlayan: **{{ a.gelistirici_adi | default: "Eloran" }}**.
 
 ## Kısaca
 
-- Uygulama hiçbir kişisel veriyi bize veya üçüncü taraflara **göndermez**.
-- Hesap açmanız gerekmez. Uygulamada sunucu, analiz aracı veya reklam yoktur.
-- Girdiğiniz bütün bilgiler yalnızca **sizin telefonunuzda** saklanır.
+- Girdiğiniz müşteri, randevu, ödeme ve fotoğraf kayıtları yalnızca **sizin telefonunuzda** saklanır; bize gönderilmez.
+- Hesap açmanız gerekmez. Uygulamanın bize ait bir sunucusu ve reklamı yoktur.
+- Fotoğraftan yazı okuyan Google parçası, Google'a yalnızca **teknik kullanım bilgisi** gönderebilir. Fotoğraflarınız ve okunan yazılar gönderilmez.
 
 ## Cihazınızda saklanan veriler
 
-Uygulamaya girdiğiniz işletme adı, müşteri adları, telefon numaraları, notlar, randevular ve hizmet fiyatları yalnızca cihazınızda, uygulamanın kendi veritabanında saklanır. Bu verilere biz erişemeyiz.
+Aşağıdaki bilgiler, siz girerseniz, yalnızca cihazınızda uygulamanın kendi kayıtlarında saklanır:
+
+- İşletme adınız, çalışma saatleriniz, hizmetleriniz, fiyatlarınız, IBAN'ınız ve görüşme bağlantınız
+- Müşterilerinizin adı, telefon numarası, adresi, notları ve fotoğrafları
+- Öğrenci gibi kişiler için veli adı ve telefonu
+- Randevular, ödemeler, kaporalar, paketler, giderler ve bekleme listesi
+
+Bu verilere biz erişemeyiz. Android'in bulut yedeği bu uygulama için kapalıdır.
 
 ## Rehber erişimi
 
-"Rehberden seç" özelliğini kullandığınızda uygulama yalnızca seçtiğiniz kişinin adını ve telefon numarasını okuyup cihazdaki kendi veritabanına kaydeder. Rehberinizin geri kalanı okunmaz ve hiçbir bilgi cihaz dışına gönderilmez. Bu izni vermek zorunlu değildir.
+Android uygulaması rehber izni istemez. "Rehberden seç" düğmesi telefonunuzun kendi rehber ekranını açar; uygulamaya yalnızca seçtiğiniz kişinin adı ve numarası gelir. Rehberinizin geri kalanını uygulama göremez.
+
+## Kamera ve fotoğraflar
+
+Kamera iznini yalnızca siz fotoğraf çekmek istediğinizde kullanırız:
+
+- **Müşteri fotoğrafı:** Eklediğiniz fotoğraf cihazınızda saklanır. Yedek dosyası alırsanız fotoğraflar da dosyaya girer.
+- **Listeden içe aktarma:** Kâğıt listenin fotoğrafı veya PDF dosyası cihazınızda okunur, uygulama kayıtlarına eklenmez. Yalnızca onayladığınız isim ve numaralar kaydedilir.
+
+## Google ML Kit (fotoğraftan yazı okuma)
+
+Fotoğraf ve PDF'lerdeki yazıyı cihazınızda Google'ın ML Kit bileşeni okur. Google'ın açıklamasına göre görüntüler ve okunan yazılar Google'a gönderilmez. ML Kit ise tanılama ve kullanım analizi için Google'a şunları gönderebilir: telefonun üreticisi, modeli ve Android sürümü; uygulamanın adı ve sürümü; işlem süresi, veri boyutu ve hata kodları; kişiyi tanımlamak için kullanılmayan, kuruluma özel bir kimlik. Bu bilgiler şifreli iletilir. Bu bilgileri biz almayız ve göremeyiz. Ayrıntılar: [ML Kit koşulları ve gizlilik](https://developers.google.com/ml-kit/terms).
+
+## Sesle randevu
+
+"Sesle randevu"yu kullandığınızda telefonunuzun kendi ses tanıma uygulaması (ör. Google veya Samsung) açılır ve konuşmanızı yazıya çevirir. Uygulamamızın mikrofon izni yoktur; yalnızca ortaya çıkan cümleyi alır. Ses tanıma uygulaması sesinizi kendi gizlilik politikasına göre işler ve internet kullanabilir.
 
 ## Bildirimler ve uygulama kilidi
 
@@ -31,27 +54,39 @@ Hatırlatma bildirimleri cihazınızda yerel olarak planlanır; bildirim sunucus
 
 ## WhatsApp mesajları
 
-"Hatırlat" veya "Mesaj" düğmesine bastığınızda uygulama hazırladığı mesajı ve müşterinin telefon numarasını cihazınızdaki WhatsApp uygulamasına iletir. Mesaj, ancak siz WhatsApp'ta gönder düğmesine bastığınızda gider; uygulama kendiliğinden mesaj göndermez. WhatsApp'ın verileri nasıl işlediği WhatsApp'ın kendi gizlilik politikasına tabidir.
+"Hatırlat" veya "Mesaj" düğmesine bastığınızda uygulama hazırladığı mesajı ve müşterinin (varsa velisinin) telefon numarasını cihazınızdaki WhatsApp uygulamasına iletir. Mesaj, ancak siz WhatsApp'ta gönder düğmesine bastığınızda gider; uygulama kendiliğinden mesaj göndermez. WhatsApp'ın verileri nasıl işlediği WhatsApp'ın kendi gizlilik politikasına tabidir.
+
+## WhatsApp soru yardımcısı (isteğe bağlı)
+
+Bu özellik kapalı gelir ve Android'in "Bildirim erişimi" iznini siz verirseniz çalışır. Android bu izinle telefondaki bütün bildirimleri uygulamaya iletir; uygulama WhatsApp dışındakileri işlemeden geçer. WhatsApp bildiriminde yalnızca gönderenin adına ve mesaj metnine bakar, metinde randevu sorusu varsa size boş saatlerinizi önerir.
+
+Mesajlar uygulamanın kayıtlarına yazılmaz ve cihaz dışına gönderilmez. Önerilen bir saate dokunursanız cevap WhatsApp'ınızdan gider; gönderenin adı ve seçtiğiniz saat randevu taslağı olarak cihazınızda saklanır. İzni istediğiniz an Android ayarlarından kapatabilirsiniz.
 
 ## Yedekleme
 
-"Yedeği dışa aktar" özelliği verilerinizi bir dosyaya kaydeder. Bu dosyayı nereye göndereceğinizi (ör. Google Drive, e-posta, WhatsApp) siz seçersiniz; yedek dosyası tamamen sizin kontrolünüzdedir.
+"Yedek al" özelliği (Pro) verilerinizi bir dosyaya kaydeder. Bu dosyayı nereye göndereceğinizi (ör. Google Drive, e-posta, WhatsApp) siz seçersiniz; yedek dosyası sizin kontrolünüzdedir.
+
+"Otomatik gece yedeği"ni açarsanız uygulama her gece seçtiğiniz klasöre bir yedek yazar ve son 7 dosyayı tutar. O klasörü bir bulut uygulaması eşitliyorsa dosya o hizmete de gider. Yedek dosyaları şifreli değildir; müşteri bilgisi içerdiği için güvenli bir yerde saklayın.
 
 ## Satın almalar
 
-Pro satın alımı Google Play veya App Store üzerinden yapılır. Ödeme bilgileriniz bizimle paylaşılmaz; uygulama yalnızca satın alımın yapılıp yapılmadığını mağazadan öğrenir.
+Pro satın alımı Google Play veya App Store üzerinden yapılır. Ödeme bilgileriniz bizimle paylaşılmaz; uygulama yalnızca satın alımın yapılıp yapılmadığını ve yeni sürüm olup olmadığını mağazadan öğrenir.
 
 ## Müşterilerinizin verileri (KVKK)
 
-Uygulamaya müşteri bilgisi giren işletme, bu veriler için 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında **veri sorumlusudur**. Müşterilerinizin bilgilerini yalnızca randevu amacıyla kaydetmenizi ve talep ettiklerinde silmenizi öneririz. Bir müşteriyi uygulamadan sildiğinizde ona ait tüm randevu kayıtları da silinir.
+Uygulamaya müşteri bilgisi giren işletme, bu veriler için 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında **veri sorumlusudur**. Müşterilerinizin bilgilerini yalnızca randevu amacıyla kaydetmenizi ve talep ettiklerinde silmenizi öneririz. Bir müşteriyi uygulamadan sildiğinizde ona ait randevular, paketler ve fotoğraflar da silinir. Öğrenci gibi 18 yaş altındaki kişilerin bilgilerini kaydediyorsanız velisinin onayını almanız gerekir.
 
-## Verilerin silinmesi
+## Saklama süresi ve silme
 
-Verileriniz yalnızca cihazınızda olduğu için silme işlemini kendiniz yaparsınız. Ayrıntılar: [Veri silme]({{ '/veri-silme/' | relative_url }}).
+Kayıtlar siz silene ya da uygulamayı kaldırana kadar cihazınızda kalır. Verileriniz yalnızca cihazınızda olduğu için silme işlemini kendiniz yaparsınız. Ayrıntılar: [Veri silme]({{ '/veri-silme/' | relative_url }}).
 
 ## Bu web sitesi
 
 mini.eloran.app çerez, analiz aracı, reklam veya izleme kodu kullanmaz; form içermez ve sizden bilgi toplamaz. Site GitHub Pages üzerinde barındırılır. GitHub, siteyi ziyaret ettiğinizde güvenlik ve hizmet amacıyla IP adresi gibi teknik bilgileri kendi sunucu kayıtlarında işleyebilir; bu konuda [GitHub Gizlilik Bildirimi](https://docs.github.com/tr/site-policy/privacy-policies/github-general-privacy-statement) geçerlidir.
+
+## Güvenlik
+
+Kayıtlar uygulamanın, diğer uygulamalara kapalı olan alanında durur. İsterseniz uygulama kilidini de açabilirsiniz.
 
 ## Çocuklar
 

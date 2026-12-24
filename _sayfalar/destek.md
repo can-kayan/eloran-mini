@@ -6,6 +6,7 @@ menude: true
 altbilgide: true
 sira: 5
 korumali: true
+karsilik: /en/support/
 ---
 {% assign a = site.data.ayarlar %}
 Bir sorun mu yaşıyorsun, bir önerin mi var? Bize yaz, en kısa sürede dönüş yapıyoruz.
@@ -15,7 +16,7 @@ Bir sorun mu yaşıyorsun, bir önerin mi var? Bize yaz, en kısa sürede dönü
 Sorunu bildirirken şunları yazarsan daha hızlı yardımcı olabiliriz:
 
 - Telefonunun markası ve modeli
-- Uygulamanın sürümü (Ayarlar ekranının en altında)
+- Uygulamanın sürümü (Menü ekranının en altında)
 - Ne yaptığında ne olduğu; mümkünse bir ekran görüntüsü
 
 ## Sık sorulanlar

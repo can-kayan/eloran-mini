@@ -1,0 +1,30 @@
+[
+  {
+    "soru": "Is Eloran Mini free?",
+    "cevap": "The free version covers up to 100 appointments a month. All Pro features are open for the first 14 days. If you need more, you buy Pro once. There is no subscription."
+  },
+  {
+    "soru": "Which professions is it for?",
+    "cevap": "Anyone who works alone and by appointment: barbers and hairdressers, beauty and care, private lessons, sports and coaching, consulting, tattoo and piercing, photography, repair and cleaning. If yours is not listed, start with \"Something else\". You can change your sector later without losing any records."
+  },
+  {
+    "soru": "Do I need the internet or an account?",
+    "cevap": "No. The app runs on your phone, works offline and needs no account. You only need the internet to buy Pro, check for updates and send WhatsApp messages."
+  },
+  {
+    "soru": "Where is my customers' information kept?",
+    "cevap": "Only on your phone. It is not sent to us and we cannot see it. With Pro you can save a backup file and restore it on a new phone. If you delete the app without a backup, your records are deleted too."
+  },
+  {
+    "soru": "Are WhatsApp messages sent automatically?",
+    "cevap": "No. The app prepares the message and opens WhatsApp, and you tap send. The message goes from your own number at no extra cost."
+  },
+  {
+    "soru": "I have a team. Can several people use it?",
+    "cevap": "Eloran Mini is made for people who work alone. For teams we recommend Eloran, which has a separate panel for each staff member."
+  },
+  {
+    "soru": "Can I move my Pro purchase to a new phone?",
+    "cevap": "Yes. On a phone signed in to the same Google account, tap \"Restore purchase\" on the Pro screen and Pro opens again."
+  }
+]

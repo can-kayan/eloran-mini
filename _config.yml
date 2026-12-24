@@ -1,6 +1,6 @@
 # Eloran Mini tanıtım sitesi (GitHub Pages + Jekyll)
 title: Eloran Mini
-description: Tek kişilik berber, kuaför ve güzellik uzmanları için çevrimdışı randevu defteri. WhatsApp hatırlatma, kazanç takibi. Abonelik yok.
+description: Tek başına çalışanlar için işine göre kurulan randevu defteri. WhatsApp hatırlatma, ödeme ve kasa takibi. İnternetsiz çalışır, abonelik yok.
 url: "https://mini.eloran.app"
 baseurl: ""
 lang: tr
@@ -17,10 +17,15 @@ collections:
   sayfalar:
     output: true
     permalink: /:name/
+  sayfalar_en:
+    output: true
+    permalink: /en/:name/
 
 defaults:
   - scope: { path: "", type: sayfalar }
     values: { layout: sayfa }
+  - scope: { path: "", type: sayfalar_en }
+    values: { layout: sayfa, dil: en }
 
 exclude:
   - README.md

@@ -1,8 +1,11 @@
 {
   "uygulama_adi": "Eloran Mini",
   "magaza_basligi": "Eloran Mini: Randevu Defteri",
+  "magaza_basligi_en": "Eloran Mini: Appointment Book",
   "slogan": "Randevu defterin artık cebinde",
-  "alt_slogan": "Tek başına çalışan berber, kuaför ve güzellik uzmanları için randevu defteri. Müşterine WhatsApp'tan tek dokunuşla hatırlat, kazancını gör. Üyelik yok, internet gerekmez, abonelik yok.",
+  "alt_slogan": "Tek başına çalışan herkes için: berberden öğretmene, antrenörden tamirciye. İşini seç, defter ona göre kurulsun. WhatsApp'tan tek dokunuşla hatırlat, kim ödedi kim ödemedi gör. Üyelik yok, abonelik yok.",
+  "slogan_en": "Your appointment book, now in your pocket",
+  "alt_slogan_en": "For everyone who works solo: barbers, tutors, trainers, repair pros. Pick your work and the book sets itself up. Remind on WhatsApp with one tap, see who paid and who did not. No account, no subscription.",
   "play_url": "https://play.google.com/store/apps/details?id=app.eloran.mini",
   "play_yayinda": false,
   "appstore_url": "",
@@ -14,6 +17,8 @@
   "deneme_gun": "14",
   "pro_fiyat": "799 TL",
   "pro_lansman_fiyat": "499 TL",
+  "pro_fiyat_en": "",
+  "pro_lansman_fiyat_en": "",
   "lansman_aktif": true,
-  "son_guncelleme": "21 Aralık 2026"
+  "son_guncelleme": "24 Aralık 2026"
 }

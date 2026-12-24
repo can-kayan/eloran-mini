@@ -1,38 +1,56 @@
 [
   {
+    "ikon": "ayar",
+    "baslik": "İşine göre kurulur",
+    "metin": "İlk açılışta işini seç: berber, güzellik, özel ders, antrenörlük, danışmanlık, dövme, fotoğraf, tamir ya da başka bir iş. Kullanmadığın işlevi kapat, ana ekranını kendin düzenle.",
+    "pro": false
+  },
+  {
     "ikon": "takvim",
     "baslik": "Günün randevuları tek ekranda",
-    "metin": "Hizmeti ve saati seç, randevu saniyeler içinde hazır. Dolu saatler kapalı görünür, çakışan randevuyu uygulama yakalar.",
+    "metin": "Hizmeti ve saati seç, randevu hazır. Çakışanı uygulama yakalar. Tekrarlayan randevu, mola, kapalı gün ve ay görünümü de var.",
     "pro": false
   },
   {
     "ikon": "mesaj",
     "baslik": "Tek dokunuşla WhatsApp hatırlatma",
-    "metin": "Hazır mesaj kendi WhatsApp'ından gider. SMS paketi yok, ek ücret yok. \"Hepsini sırayla gönder\" ile yarının tüm müşterilerine bir dakikada hatırlat.",
+    "metin": "Hazır mesaj kendi WhatsApp'ından gider, SMS ücreti yok. \"Yarın boş musunuz?\" sorusuna da boş saatlerinle hazır cevap verir.",
+    "pro": false
+  },
+  {
+    "ikon": "para",
+    "baslik": "Kim ödedi, kim ödemedi",
+    "metin": "Ödenmeyenleri, kaporayı ve kalan borcu gör. Günlük, haftalık, aylık ve yıllık gelirin tek dokunuşta. Pro ile giderler ve net kazanç.",
     "pro": false
   },
   {
     "ikon": "kisi",
     "baslik": "Her müşterinin geçmişi ve notu",
-    "metin": "Kaç kez geldi, ne yaptırdı, ne harcadı, kaç kez gelmedi. Boya numarası, kesim şekli, alerji gibi notlar müşterinin kartında.",
-    "pro": false
-  },
-  {
-    "ikon": "para",
-    "baslik": "Ne kazandığını her gün bil",
-    "metin": "Günlük, haftalık ve aylık kazanç; gelen, gelmeyen ve iptal edilen randevular. Pro ile hizmet bazında kazanç raporu.",
+    "metin": "Kaç kez geldi, ne harcadı, kaç kez gelmedi. Adres ve yol tarifi, veli bilgisi ve notlar kartında. Pro ile fotoğraf da eklenir.",
     "pro": false
   },
   {
     "ikon": "geri",
-    "baslik": "Kaybolan müşteriyi geri çağır",
-    "metin": "Uzun süredir uğramayan düzenli müşterilerini listeler, hazır mesajla geri çağırırsın.",
+    "baslik": "Boş saatini doldur",
+    "metin": "Bekleme listesi iptal olan saate uyan kişiyi önüne getirir. Uzun süredir gelmeyeni hazır mesajla geri çağırırsın.",
+    "pro": true
+  },
+  {
+    "ikon": "paket",
+    "baslik": "Paket ve seans takibi",
+    "metin": "Ön ödemeli paket sat. Her randevuda kalan seans kendiliğinden düşer, kalan ödemeyi görürsün.",
+    "pro": true
+  },
+  {
+    "ikon": "yedek",
+    "baslik": "Yedek ve raporlar",
+    "metin": "Yedek dosyası al ya da her gece seçtiğin klasöre otomatik yedekle. Kasanı Excel veya PDF olarak dışa aktar.",
     "pro": true
   },
   {
     "ikon": "kilit",
-    "baslik": "Veriler senin telefonunda",
-    "metin": "Üyelik ve internet gerekmez, reklam yok. Müşteri bilgileri hiçbir sunucuya gönderilmez. Parmak izi kilidi ve tek dokunuşla yedek.",
+    "baslik": "Kayıtların senin telefonunda",
+    "metin": "Hesap ve reklam yok. Müşterilerin, randevuların ve fotoğrafların bize gönderilmez. Parmak izi ya da yüz tanıma kilidi var.",
     "pro": false
   }
 ]

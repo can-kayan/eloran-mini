@@ -1,0 +1,56 @@
+[
+  {
+    "ikon": "ayar",
+    "baslik": "Sets itself up for your work",
+    "metin": "Pick your work on first launch: barber, beauty, private lessons, coaching, consulting, tattoo, photography, repair or anything else. Turn off what you do not use and arrange your own home screen.",
+    "pro": false
+  },
+  {
+    "ikon": "takvim",
+    "baslik": "Your day on one screen",
+    "metin": "Choose the service and the time, and the appointment is ready. The app catches clashes. Repeating appointments, breaks, days off and a month view are there too.",
+    "pro": false
+  },
+  {
+    "ikon": "mesaj",
+    "baslik": "WhatsApp reminders in one tap",
+    "metin": "The ready-made message goes from your own WhatsApp, so there are no SMS fees. It also answers \"are you free tomorrow?\" with your free times.",
+    "pro": false
+  },
+  {
+    "ikon": "para",
+    "baslik": "Who paid, who did not",
+    "metin": "See unpaid appointments, deposits and what is left to pay. Daily, weekly, monthly and yearly income in one tap. Expenses and net income with Pro.",
+    "pro": false
+  },
+  {
+    "ikon": "kisi",
+    "baslik": "A history and notes for every customer",
+    "metin": "How often they came, what they spent, how often they did not show up. Address and directions, parent contact and notes on their card. Photos with Pro.",
+    "pro": false
+  },
+  {
+    "ikon": "geri",
+    "baslik": "Fill your empty hours",
+    "metin": "When someone cancels, the waiting list shows who fits that time. Invite back customers you have not seen for a while with a ready message.",
+    "pro": true
+  },
+  {
+    "ikon": "paket",
+    "baslik": "Packages and sessions",
+    "metin": "Sell prepaid packages. Each appointment takes one session off by itself, and you see what is left to pay.",
+    "pro": true
+  },
+  {
+    "ikon": "yedek",
+    "baslik": "Backups and reports",
+    "metin": "Save a backup file or back up every night to a folder you choose. Export your income as Excel or PDF.",
+    "pro": true
+  },
+  {
+    "ikon": "kilit",
+    "baslik": "Your records stay on your phone",
+    "metin": "No account and no ads. Your customers, appointments and photos are never sent to us. Lock the app with your fingerprint or face.",
+    "pro": false
+  }
+]

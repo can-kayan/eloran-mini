@@ -1,0 +1,292 @@
+{
+  "aciklama": {
+    "yer": "Arama motorlarında görünen açıklama",
+    "tr": "Tek başına çalışanlar için işine göre kurulan randevu defteri. WhatsApp hatırlatma, ödeme ve kasa takibi. İnternetsiz çalışır, abonelik yok.",
+    "en": "An appointment book for people who work solo. WhatsApp reminders, payments and income. Works offline, no subscription."
+  },
+  "ozellikler": {
+    "yer": "Menü: Özellikler",
+    "tr": "Özellikler",
+    "en": "Features"
+  },
+  "fiyat": {
+    "yer": "Menü: Fiyat",
+    "tr": "Fiyat",
+    "en": "Pricing"
+  },
+  "duyurular": {
+    "yer": "Duyurular başlığı",
+    "tr": "Duyurular",
+    "en": "News"
+  },
+  "duyurular_aciklama": {
+    "yer": "Duyurular sayfasının açıklaması",
+    "tr": "Eloran Mini'deki yenilikler ve duyurular.",
+    "en": "What is new in Eloran Mini."
+  },
+  "duyuru_yok": {
+    "yer": "Duyuru yokken",
+    "tr": "Şimdilik duyuru yok.",
+    "en": "No news yet."
+  },
+  "duyuru_oku": {
+    "yer": "Üst şeritteki bağlantı",
+    "tr": "Duyuruyu oku",
+    "en": "Read more"
+  },
+  "duyuru_tumu": {
+    "yer": "Tüm duyurular bağlantısı",
+    "tr": "Tüm duyurular",
+    "en": "All news"
+  },
+  "duyuru_devam": {
+    "yer": "Duyuru bağlantısının varsayılan yazısı",
+    "tr": "Devamı",
+    "en": "More"
+  },
+  "ust_etiket": {
+    "yer": "Ana başlığın üstündeki etiket",
+    "tr": "Eloran ailesinden · Tek başına çalışanlar için",
+    "en": "From the Eloran family · For solo professionals"
+  },
+  "deneme_notu": {
+    "yer": "Mağaza düğmelerinin altı ([gun] ve [limit] Ayarlar'dan gelir)",
+    "tr": "[gun] gün tüm özellikler ücretsiz. Sonra ayda [limit] randevuya kadar ücretsiz.",
+    "en": "All features free for [gun] days. After that, free for up to [limit] appointments a month."
+  },
+  "play_var": {
+    "yer": "Google Play düğmesi (yayındayken)",
+    "tr": "Hemen indir",
+    "en": "Get it on"
+  },
+  "play_yok": {
+    "yer": "Google Play düğmesi (yayında değilken)",
+    "tr": "Çok yakında",
+    "en": "Coming soon"
+  },
+  "app_var": {
+    "yer": "App Store düğmesi (yayındayken)",
+    "tr": "İndir",
+    "en": "Download on the"
+  },
+  "app_yok": {
+    "yer": "App Store düğmesi (yayında değilken)",
+    "tr": "Yakında",
+    "en": "Coming later"
+  },
+  "kanit_1": {
+    "yer": "Öne çıkan 1: büyük yazı",
+    "tr": "0 TL",
+    "en": "Zero"
+  },
+  "kanit_1_alt": {
+    "yer": "Öne çıkan 1: küçük yazı",
+    "tr": "SMS ücreti",
+    "en": "SMS fees"
+  },
+  "kanit_2": {
+    "yer": "Öne çıkan 2: büyük yazı",
+    "tr": "İnternetsiz",
+    "en": "Offline"
+  },
+  "kanit_2_alt": {
+    "yer": "Öne çıkan 2: küçük yazı",
+    "tr": "her yerde çalışır",
+    "en": "works anywhere"
+  },
+  "kanit_3": {
+    "yer": "Öne çıkan 3: büyük yazı",
+    "tr": "Üyeliksiz",
+    "en": "No account"
+  },
+  "kanit_3_alt": {
+    "yer": "Öne çıkan 3: küçük yazı",
+    "tr": "veriler telefonunda",
+    "en": "data stays on your phone"
+  },
+  "kanit_4": {
+    "yer": "Öne çıkan 4: büyük yazı",
+    "tr": "Aboneliksiz",
+    "en": "No subscription"
+  },
+  "kanit_4_alt": {
+    "yer": "Öne çıkan 4: küçük yazı",
+    "tr": "Pro bir kez alınır",
+    "en": "buy Pro once"
+  },
+  "ozellik_baslik": {
+    "yer": "Özellikler bölümü: başlık",
+    "tr": "Kâğıt defterin yaptığı her şey, fazlasıyla",
+    "en": "Everything your paper book does, and more"
+  },
+  "ozellik_alt": {
+    "yer": "Özellikler bölümü: alt metin",
+    "tr": "Eloran'ın işletmeler için geliştirdiği randevu deneyimi, tek başına çalışanlar için sadeleştirildi.",
+    "en": "The booking experience Eloran built for businesses, made simple for people who work alone."
+  },
+  "bakis_baslik": {
+    "yer": "Telefon görselleri: başlık",
+    "tr": "Bir bakışta Eloran Mini",
+    "en": "Eloran Mini at a glance"
+  },
+  "bakis_1": {
+    "yer": "Görsel 1: başlık",
+    "tr": "Günün ajandası",
+    "en": "Your day"
+  },
+  "bakis_1_alt": {
+    "yer": "Görsel 1: metin",
+    "tr": "Randevular, beklenen ve kazanılan tek ekranda",
+    "en": "Appointments, expected and earned on one screen"
+  },
+  "bakis_2": {
+    "yer": "Görsel 2: başlık",
+    "tr": "WhatsApp hatırlatma",
+    "en": "WhatsApp reminder"
+  },
+  "bakis_2_alt": {
+    "yer": "Görsel 2: metin",
+    "tr": "Hazır mesaj kendi numarandan, SMS ücreti yok",
+    "en": "A ready message from your own number, no SMS fees"
+  },
+  "bakis_3": {
+    "yer": "Görsel 3: başlık",
+    "tr": "Kasa",
+    "en": "Income"
+  },
+  "bakis_3_alt": {
+    "yer": "Görsel 3: metin",
+    "tr": "Ne kazandığını gör, Pro ile hizmetlere göre ayır",
+    "en": "See what you earn, split by service with Pro"
+  },
+  "fiyat_baslik": {
+    "yer": "Fiyat bölümü: başlık",
+    "tr": "Abonelik yok. Bir kere öde, hep senin.",
+    "en": "No subscription. Pay once, keep it."
+  },
+  "fiyat_alt": {
+    "yer": "Fiyat bölümü: alt metin",
+    "tr": "Ücretsiz başla, işin büyüyünce Pro'ya bir kez geç.",
+    "en": "Start free and move to Pro once your work grows."
+  },
+  "ucretsiz": {
+    "yer": "Ücretsiz sürümün adı",
+    "tr": "Ücretsiz",
+    "en": "Free"
+  },
+  "ucretsiz_tutar": {
+    "yer": "Ücretsiz sürümün tutarı",
+    "tr": "0 TL",
+    "en": "Free"
+  },
+  "ucretsiz_liste": {
+    "yer": "Ücretsiz sürümdekiler (her satır bir madde)",
+    "tr": "Ayda [limit] randevu\nWhatsApp hatırlatma ve onay mesajı\nMüşteri geçmişi ve notlar\nÖdenmeyen, kapora ve borç takibi\nGünlük, haftalık, aylık gelir\nTekrarlayan randevu, mola, adres, online görüşme\nWidget ve uygulama kilidi\nExcel, PDF ve fotoğraftan içe aktarma",
+    "en": "[limit] appointments a month\nWhatsApp reminders and confirmations\nCustomer history and notes\nUnpaid, deposit and balance tracking\nDaily, weekly and monthly income\nRepeating appointments, breaks, addresses, online meetings\nWidget and app lock\nImport from Excel, PDF and photos"
+  },
+  "tek_sefer": {
+    "yer": "Pro rozeti",
+    "tr": "Tek seferlik",
+    "en": "One-time"
+  },
+  "lansman_notu": {
+    "yer": "Lansman fiyatı notu",
+    "tr": "Lansmana özel fiyat",
+    "en": "Launch price"
+  },
+  "fiyat_magazada": {
+    "yer": "Pro fiyatı boşken görünen yazı",
+    "tr": "Tek seferlik ödeme",
+    "en": "One-time payment"
+  },
+  "fiyat_magazada_not": {
+    "yer": "Pro fiyatı boşken görünen not",
+    "tr": "Fiyatı mağazada görürsün",
+    "en": "The store shows the price in your currency"
+  },
+  "pro_liste": {
+    "yer": "Pro sürümdekiler (her satır bir madde)",
+    "tr": "Sınırsız randevu\nÖdeme türü ve hizmete göre rapor, gider ve net kazanç\nPaket ve seans takibi, müşteri fotoğrafları\nBekleme listesi ve geri çağırma\nYedek dosyası ve otomatik gece yedeği\nSesle randevu, Excel ve PDF rapor\nÜcretsiz sürümdeki her şey",
+    "en": "Unlimited appointments\nReports by payment type and service, expenses and net income\nPackages and sessions, customer photos\nWaiting list and win-back messages\nBackup file and automatic nightly backup\nVoice booking, Excel and PDF reports\nEverything in the free version"
+  },
+  "fiyat_dip": {
+    "yer": "Fiyat bölümünün altındaki not",
+    "tr": "İlk [gun] gün Pro özellikleri ücretsiz açık; kart bilgisi istenmez. Satın alma Google Play veya App Store üzerinden yapılır.",
+    "en": "Pro features are free for the first [gun] days, no card needed. You buy Pro through Google Play or the App Store."
+  },
+  "sss_baslik": {
+    "yer": "Sık sorulanlar: başlık",
+    "tr": "Sık sorulanlar",
+    "en": "Questions and answers"
+  },
+  "sss_alt": {
+    "yer": "Sık sorulanlar: alt metin",
+    "tr": "Aklına takılan başka bir şey varsa",
+    "en": "Anything else on your mind?"
+  },
+  "sss_yaz": {
+    "yer": "Sık sorulanlar: destek bağlantısı",
+    "tr": "bize yaz",
+    "en": "Write to us"
+  },
+  "ekip_baslik": {
+    "yer": "Eloran bölümü: başlık",
+    "tr": "Ekibin büyüdü mü?",
+    "en": "Has your team grown?"
+  },
+  "ekip_metin": {
+    "yer": "Eloran bölümü: metin",
+    "tr": "Birden fazla çalışan, ayrı çalışan panelleri ve çok şubeli yapı için Eloran'ı incele.",
+    "en": "For several staff members, separate staff panels and more than one branch, have a look at Eloran."
+  },
+  "alt_metin": {
+    "yer": "Sayfa altı: tanım",
+    "tr": "Tek başına çalışanlar için randevu defteri.",
+    "en": "The appointment book for solo professionals."
+  },
+  "alt_ekip": {
+    "yer": "Sayfa altı: ekip sorusu",
+    "tr": "Ekibin mi var?",
+    "en": "Have a team?"
+  },
+  "alt_eloran": {
+    "yer": "Sayfa altı: Eloran bağlantısı",
+    "tr": "Eloran'ı incele",
+    "en": "See Eloran"
+  },
+  "cerez": {
+    "yer": "Sayfa altı: çerez notu",
+    "tr": "Bu site çerez ve izleme kodu kullanmaz.",
+    "en": "This site uses no cookies or trackers."
+  },
+  "guncelleme": {
+    "yer": "Son güncelleme yazısı",
+    "tr": "Son güncelleme",
+    "en": "Last updated"
+  },
+  "icerige_gec": {
+    "yer": "Ekran okuyucu: içeriğe geç",
+    "tr": "İçeriğe geç",
+    "en": "Skip to content"
+  },
+  "ana_menu": {
+    "yer": "Ekran okuyucu: ana menü",
+    "tr": "Ana menü",
+    "en": "Main menu"
+  },
+  "alt_menu": {
+    "yer": "Ekran okuyucu: alt menü",
+    "tr": "Alt menü",
+    "en": "Footer menu"
+  },
+  "one_cikanlar": {
+    "yer": "Ekran okuyucu: öne çıkanlar",
+    "tr": "Öne çıkanlar",
+    "en": "Highlights"
+  },
+  "eposta_yok": {
+    "yer": "Destek e-postası boşken",
+    "tr": "destek e-postası henüz eklenmedi",
+    "en": "support email not added yet"
+  }
+}

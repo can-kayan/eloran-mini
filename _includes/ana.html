@@ -1,0 +1,119 @@
+{%- assign a = site.data.ayarlar -%}
+{%- assign m = site.data.metinler -%}
+{%- assign dil = page.dil | default: "tr" -%}
+{%- if dil == "en" %}{% assign slogan = a.slogan_en | default: a.slogan %}{% assign alt_slogan = a.alt_slogan_en | default: a.alt_slogan %}{% assign fiyat = a.pro_fiyat_en %}{% assign lansman = a.pro_lansman_fiyat_en %}{% assign ozellikler = site.data.ozellikler_en %}{% assign sss = site.data.sss_en %}{% assign haber = "/en/news/" %}{% assign destek = "/en/support/" %}
+{%- else %}{% assign slogan = a.slogan %}{% assign alt_slogan = a.alt_slogan %}{% assign fiyat = a.pro_fiyat %}{% assign lansman = a.pro_lansman_fiyat %}{% assign ozellikler = site.data.ozellikler %}{% assign sss = site.data.sss %}{% assign haber = "/duyurular/" %}{% assign destek = "/destek/" %}{% endif -%}
+{%- include aktif.html -%}
+{%- assign one = aktif | where: "one_cikan", true | first -%}
+{%- if one %}
+<div class="serit"><div class="kap"><strong>{% if dil == "en" %}{{ one.baslik_en | escape }}{% else %}{{ one.baslik | escape }}{% endif %}</strong> <a href="{{ haber | relative_url }}#d-{{ one.id }}">{{ m.duyuru_oku[dil] | escape }} →</a></div></div>
+{%- endif %}
+<section class="hero">
+  <div class="kap hero-ic">
+    <div class="hero-metin">
+      <p class="ust-etiket">{{ m.ust_etiket[dil] | escape }}</p>
+      <h1>{{ slogan | escape }}</h1>
+      <p class="buyuk">{{ alt_slogan | escape }}</p>
+      {% include magaza.html %}
+      <p class="kucuk">{{ m.deneme_notu[dil] | replace: "[gun]", a.deneme_gun | replace: "[limit]", a.ucretsiz_limit | escape }}</p>
+    </div>
+    <div class="hero-gorsel">
+      <div class="tel-arka">{% if dil == "en" %}{% include en/tel-kazanc.html %}{% else %}{% include tel-kazanc.html %}{% endif %}</div>
+      <div class="tel-on">{% if dil == "en" %}{% include en/tel-ajanda.html %}{% else %}{% include tel-ajanda.html %}{% endif %}</div>
+    </div>
+  </div>
+</section>
+
+<section class="kap kanit" aria-label="{{ m.one_cikanlar[dil] }}">
+  <div><b>{{ m.kanit_1[dil] | escape }}</b><span>{{ m.kanit_1_alt[dil] | escape }}</span></div>
+  <div><b>{{ m.kanit_2[dil] | escape }}</b><span>{{ m.kanit_2_alt[dil] | escape }}</span></div>
+  <div><b>{{ m.kanit_3[dil] | escape }}</b><span>{{ m.kanit_3_alt[dil] | escape }}</span></div>
+  <div><b>{{ m.kanit_4[dil] | escape }}</b><span>{{ m.kanit_4_alt[dil] | escape }}</span></div>
+</section>
+
+<section id="ozellikler" class="kap blok">
+  <h2>{{ m.ozellik_baslik[dil] | escape }}</h2>
+  <p class="alt-baslik">{{ m.ozellik_alt[dil] | escape }}</p>
+  <div class="izgara">
+    {%- for o in ozellikler %}
+    <div class="kart">
+      <div class="ikon" aria-hidden="true">{% include ikon.html ad=o.ikon %}</div>
+      <h3>{{ o.baslik | escape }}{% if o.pro %} <span class="rozet">Pro</span>{% endif %}</h3>
+      <p>{{ o.metin | escape }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="koyu">
+  <div class="kap">
+    <h2>{{ m.bakis_baslik[dil] | escape }}</h2>
+    <div class="galeri">
+      <figure>{% if dil == "en" %}{% include en/tel-ajanda.html %}{% else %}{% include tel-ajanda.html %}{% endif %}<figcaption><b>{{ m.bakis_1[dil] | escape }}</b>{{ m.bakis_1_alt[dil] | escape }}</figcaption></figure>
+      <figure>{% if dil == "en" %}{% include en/tel-whatsapp.html %}{% else %}{% include tel-whatsapp.html %}{% endif %}<figcaption><b>{{ m.bakis_2[dil] | escape }}</b>{{ m.bakis_2_alt[dil] | escape }}</figcaption></figure>
+      <figure>{% if dil == "en" %}{% include en/tel-kazanc.html %}{% else %}{% include tel-kazanc.html %}{% endif %}<figcaption><b>{{ m.bakis_3[dil] | escape }}</b>{{ m.bakis_3_alt[dil] | escape }}</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="fiyat" class="kap blok">
+  <h2>{{ m.fiyat_baslik[dil] | escape }}</h2>
+  <p class="alt-baslik">{{ m.fiyat_alt[dil] | escape }}</p>
+  <div class="fiyatlar">
+    <div class="fiyat">
+      <h3>{{ m.ucretsiz[dil] | escape }}</h3>
+      <p class="tutar">{{ m.ucretsiz_tutar[dil] | escape }}</p>
+      {% assign liste = m.ucretsiz_liste[dil] | replace: "[limit]", a.ucretsiz_limit | escape | newline_to_br | split: "<br />" -%}
+      <ul>
+        {%- for x in liste %}{% assign y = x | strip %}{% if y != "" %}
+        <li>{{ y }}</li>{% endif %}{% endfor %}
+      </ul>
+    </div>
+    <div class="fiyat vurgu">
+      <h3>Pro <span class="rozet">{{ m.tek_sefer[dil] | escape }}</span></h3>
+      {%- if fiyat == nil or fiyat == "" %}
+      <p class="tutar tutar-yazi">{{ m.fiyat_magazada[dil] | escape }}</p>
+      <p class="not">{{ m.fiyat_magazada_not[dil] | escape }}</p>
+      {%- elsif a.lansman_aktif and lansman and lansman != "" %}
+      <p class="tutar"><s>{{ fiyat | escape }}</s> {{ lansman | escape }}</p>
+      <p class="not">{{ m.lansman_notu[dil] | escape }}</p>
+      {%- else %}
+      <p class="tutar">{{ fiyat | escape }}</p>
+      {%- endif %}
+      {% assign liste = m.pro_liste[dil] | replace: "[limit]", a.ucretsiz_limit | escape | newline_to_br | split: "<br />" -%}
+      <ul>
+        {%- for x in liste %}{% assign y = x | strip %}{% if y != "" %}
+        <li>{{ y }}</li>{% endif %}{% endfor %}
+      </ul>
+    </div>
+  </div>
+  <p class="orta kucuk">{{ m.fiyat_dip[dil] | replace: "[gun]", a.deneme_gun | escape }}</p>
+</section>
+
+{%- if aktif.size > 0 %}
+<section class="kap blok">
+  <h2>{{ m.duyurular[dil] | escape }}</h2>
+  <div class="duyurular">
+    {%- for d in aktif limit: 3 %}{% include duyuru.html d=d %}{% endfor %}
+  </div>
+  <p class="orta"><a href="{{ haber | relative_url }}">{{ m.duyuru_tumu[dil] | escape }} →</a></p>
+</section>
+{%- endif %}
+
+<section id="sss" class="kap blok dar">
+  <h2>{{ m.sss_baslik[dil] | escape }}</h2>
+  <p class="alt-baslik">{{ m.sss_alt[dil] | escape }} <a href="{{ destek | relative_url }}">{{ m.sss_yaz[dil] | escape }}</a>.</p>
+  {%- for s in sss %}
+  <details><summary>{{ s.soru | escape }}</summary><p>{{ s.cevap | escape }}</p></details>
+  {%- endfor %}
+</section>
+
+<section class="kap blok">
+  <div class="eloran">
+    <div>
+      <h2>{{ m.ekip_baslik[dil] | escape }}</h2>
+      <p>{{ m.ekip_metin[dil] | escape }}</p>
+    </div>
+    <a class="btn btn-acik" href="{{ a.eloran_url }}">eloran.app →</a>
+  </div>
+</section>

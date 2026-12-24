@@ -9,6 +9,9 @@
 {%- when "kilit" -%}<rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>
 {%- when "yildiz" -%}<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/>
 {%- when "zil" -%}<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4Z"/><path d="M10 21h4"/>
+{%- when "ayar" -%}<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>
+{%- when "paket" -%}<rect x="4" y="9" width="16" height="11" rx="2"/><path d="M6 6h12M8 3h8"/>
+{%- when "yedek" -%}<path d="M12 3v11M8 10l4 4 4-4"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
 {%- endcase -%}
 {%- endcapture -%}
 {%- if yol != "" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{{ yol }}</svg>{%- else -%}{{ i }}{%- endif -%}

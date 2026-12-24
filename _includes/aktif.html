@@ -1,0 +1,2 @@
+{%- assign aktif = site.data.duyurular | where: "aktif", true | sort: "tarih" | reverse -%}
+{%- if page.dil == "en" %}{% assign aktif = aktif | where_exp: "x", "x.baslik_en" | where_exp: "x", "x.baslik_en != ''" %}{% endif -%}

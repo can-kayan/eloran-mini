@@ -1,0 +1,15 @@
+---
+layout: default
+dil: en
+baslik: News
+aciklama: What is new in Eloran Mini.
+karsilik: /duyurular/
+---
+{%- include aktif.html -%}{%- assign m = site.data.metinler -%}{%- assign dil = page.dil | default: "tr" -%}
+<section class="kap metin-sayfa">
+  <h1>{{ m.duyurular[dil] | escape }}</h1>
+  {%- if aktif.size == 0 %}<p>{{ m.duyuru_yok[dil] | escape }}</p>{% endif %}
+  <div class="duyurular tek">
+    {%- for d in aktif %}{% include duyuru.html d=d %}{% endfor %}
+  </div>
+</section>

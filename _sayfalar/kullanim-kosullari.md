@@ -5,8 +5,9 @@ aciklama: Eloran Mini uygulamasının kullanım koşulları.
 menude: false
 altbilgide: true
 sira: 30
-guncelleme: 21 Aralık 2026
+guncelleme: 24 Aralık 2026
 korumali: true
+karsilik: /en/terms/
 ---
 {% assign a = site.data.ayarlar %}
 Bu koşullar **{{ a.magaza_basligi }}** uygulamasının kullanımı için geçerlidir. Uygulamayı indirerek veya kullanarak bu koşulları kabul etmiş olursunuz.
@@ -24,7 +25,7 @@ Eloran Mini, randevu, müşteri ve kazanç kayıtlarınızı telefonunuzda tutma
 
 ## Verilerinizin sorumluluğu
 
-Veriler yalnızca cihazınızda saklandığı için, telefonun kaybolması, bozulması veya uygulamanın silinmesi hâlinde veriler kaybolabilir. Düzenli olarak yedek almak sizin sorumluluğunuzdadır. Uygulamaya kaydettiğiniz müşteri bilgileri için KVKK kapsamında veri sorumlusu işletmenizdir.
+Veriler yalnızca cihazınızda saklandığı için, telefonun kaybolması, bozulması veya uygulamanın silinmesi hâlinde veriler kaybolabilir. Pro ile yedek alabilirsiniz; yedek almak ve yedek dosyasını korumak sizin sorumluluğunuzdadır. Uygulamaya kaydettiğiniz müşteri bilgileri için KVKK kapsamında veri sorumlusu işletmenizdir.
 
 ## WhatsApp ve üçüncü taraf uygulamalar
 
