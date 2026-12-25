@@ -34,20 +34,10 @@
     "tr": "Duyuruyu oku",
     "en": "Read more"
   },
-  "duyuru_tumu": {
-    "yer": "Tüm duyurular bağlantısı",
-    "tr": "Tüm duyurular",
-    "en": "All news"
-  },
   "duyuru_devam": {
     "yer": "Duyuru bağlantısının varsayılan yazısı",
     "tr": "Devamı",
     "en": "More"
-  },
-  "ust_etiket": {
-    "yer": "Ana başlığın üstündeki etiket",
-    "tr": "Eloran ailesinden · Tek başına çalışanlar için",
-    "en": "From the Eloran family · For solo professionals"
   },
   "deneme_notu": {
     "yer": "Mağaza düğmelerinin altı ([gun] ve [limit] Ayarlar'dan gelir)",
@@ -119,46 +109,6 @@
     "tr": "Kâğıt defterin yaptığı her şey, fazlasıyla",
     "en": "Everything your paper book does, and more"
   },
-  "ozellik_alt": {
-    "yer": "Özellikler bölümü: alt metin",
-    "tr": "Eloran'ın işletmeler için geliştirdiği randevu deneyimi, tek başına çalışanlar için sadeleştirildi.",
-    "en": "The booking experience Eloran built for businesses, made simple for people who work alone."
-  },
-  "bakis_baslik": {
-    "yer": "Telefon görselleri: başlık",
-    "tr": "Bir bakışta Eloran Mini",
-    "en": "Eloran Mini at a glance"
-  },
-  "bakis_1": {
-    "yer": "Görsel 1: başlık",
-    "tr": "Günün ajandası",
-    "en": "Your day"
-  },
-  "bakis_1_alt": {
-    "yer": "Görsel 1: metin",
-    "tr": "Randevular, beklenen ve kazanılan tek ekranda",
-    "en": "Appointments, expected and earned on one screen"
-  },
-  "bakis_2": {
-    "yer": "Görsel 2: başlık",
-    "tr": "WhatsApp hatırlatma",
-    "en": "WhatsApp reminder"
-  },
-  "bakis_2_alt": {
-    "yer": "Görsel 2: metin",
-    "tr": "Hazır mesaj kendi numarandan, SMS ücreti yok",
-    "en": "A ready message from your own number, no SMS fees"
-  },
-  "bakis_3": {
-    "yer": "Görsel 3: başlık",
-    "tr": "Kasa",
-    "en": "Income"
-  },
-  "bakis_3_alt": {
-    "yer": "Görsel 3: metin",
-    "tr": "Ne kazandığını gör, Pro ile hizmetlere göre ayır",
-    "en": "See what you earn, split by service with Pro"
-  },
   "fiyat_baslik": {
     "yer": "Fiyat bölümü: başlık",
     "tr": "Abonelik yok. Bir kere öde, hep senin.",
@@ -172,7 +122,7 @@
   "ucretsiz": {
     "yer": "Ücretsiz sürümün adı",
     "tr": "Ücretsiz",
-    "en": "Free"
+    "en": "Standard"
   },
   "ucretsiz_tutar": {
     "yer": "Ücretsiz sürümün tutarı",
@@ -181,8 +131,8 @@
   },
   "ucretsiz_liste": {
     "yer": "Ücretsiz sürümdekiler (her satır bir madde)",
-    "tr": "Ayda [limit] randevu\nWhatsApp hatırlatma ve onay mesajı\nMüşteri geçmişi ve notlar\nÖdenmeyen, kapora ve borç takibi\nGünlük, haftalık, aylık gelir\nTekrarlayan randevu, mola, adres, online görüşme\nWidget ve uygulama kilidi\nExcel, PDF ve fotoğraftan içe aktarma",
-    "en": "[limit] appointments a month\nWhatsApp reminders and confirmations\nCustomer history and notes\nUnpaid, deposit and balance tracking\nDaily, weekly and monthly income\nRepeating appointments, breaks, addresses, online meetings\nWidget and app lock\nImport from Excel, PDF and photos"
+    "tr": "Ayda [limit] randevu\nWhatsApp hatırlatma ve onay mesajı\n7 ana ekran widget'ı\nMüşteri geçmişi ve notlar\nÖdenmeyen, kapora ve borç takibi\nGünlük, haftalık, aylık ve yıllık gelir\nExcel, PDF ve fotoğraftan içe aktarma\nYedek dosyası ve uygulama kilidi",
+    "en": "[limit] appointments a month\nWhatsApp reminders and confirmations\n7 home screen widgets\nCustomer history and notes\nUnpaid, deposit and balance tracking\nDaily, weekly, monthly and yearly income\nImport from Excel, PDF and photos\nBackup file and app lock"
   },
   "tek_sefer": {
     "yer": "Pro rozeti",
@@ -206,8 +156,8 @@
   },
   "pro_liste": {
     "yer": "Pro sürümdekiler (her satır bir madde)",
-    "tr": "Sınırsız randevu\nÖdeme türü ve hizmete göre rapor, gider ve net kazanç\nPaket ve seans takibi, müşteri fotoğrafları\nBekleme listesi ve geri çağırma\nYedek dosyası ve otomatik gece yedeği\nSesle randevu, Excel ve PDF rapor\nÜcretsiz sürümdeki her şey",
-    "en": "Unlimited appointments\nReports by payment type and service, expenses and net income\nPackages and sessions, customer photos\nWaiting list and win-back messages\nBackup file and automatic nightly backup\nVoice booking, Excel and PDF reports\nEverything in the free version"
+    "tr": "Ücretsiz sürümdeki her şey\nSınırsız randevu\nÖdeme türüne göre rapor, gider ve net kazanç\nPaket ve seans takibi\nMüşteri fotoğrafları\nBekleme listesi ve geri çağırma\nSesle randevu\nHer gece otomatik yedek, Excel ve PDF rapor",
+    "en": "Everything in the free version\nUnlimited appointments\nReports by payment type, expenses and net income\nPackages and sessions\nCustomer photos\nWaiting list and win-back messages\nVoice booking\nAutomatic nightly backup, Excel and PDF reports"
   },
   "fiyat_dip": {
     "yer": "Fiyat bölümünün altındaki not",
@@ -279,14 +229,89 @@
     "tr": "Alt menü",
     "en": "Footer menu"
   },
-  "one_cikanlar": {
-    "yer": "Ekran okuyucu: öne çıkanlar",
-    "tr": "Öne çıkanlar",
-    "en": "Highlights"
-  },
   "eposta_yok": {
     "yer": "Destek e-postası boşken",
     "tr": "destek e-postası henüz eklenmedi",
     "en": "support email not added yet"
+  },
+  "menu_widget": {
+    "yer": "Menü: Widget",
+    "tr": "Widget",
+    "en": "Widgets"
+  },
+  "menu_menu": {
+    "yer": "Menü: Menü",
+    "tr": "Menü",
+    "en": "Menu"
+  },
+  "menu_isin": {
+    "yer": "Menü: İşin",
+    "tr": "İşin",
+    "en": "Your work"
+  },
+  "menu_sss": {
+    "yer": "Menü: Sorular",
+    "tr": "Sorular",
+    "en": "Questions"
+  },
+  "devam": {
+    "yer": "Ekranın altındaki ilerleme düğmesi",
+    "tr": "Devam",
+    "en": "Next"
+  },
+  "telefon_ipucu": {
+    "yer": "Ana sahne: telefonun yanındaki ipucu",
+    "tr": "Telefon çalışıyor, düğmelerine dokunabilirsin.",
+    "en": "The phone is live. Go ahead and tap its buttons."
+  },
+  "widget_baslik": {
+    "yer": "Widget sahnesi: başlık",
+    "tr": "İşinin çoğu ana ekranda biter",
+    "en": "Most of your day fits on the home screen"
+  },
+  "widget_alt": {
+    "yer": "Widget sahnesi: alt metin",
+    "tr": "Yedi widget var. Birini seç, telefonda göstereyim.",
+    "en": "There are seven widgets. Pick one to see it on the phone."
+  },
+  "widget_boyut": {
+    "yer": "Widget sahnesi: boyut notu",
+    "tr": "Uzun basıp kenarından çekince büyür, büyüdükçe daha çok satır gösterir.",
+    "en": "Press and hold to resize. A bigger widget shows more lines."
+  },
+  "araclar_baslik": {
+    "yer": "Menü sahnesi: başlık",
+    "tr": "Menüyü aç, içini gez",
+    "en": "Open the menu and look around"
+  },
+  "araclar_alt": {
+    "yer": "Menü sahnesi: alt metin",
+    "tr": "Bir araca dokun, gerçek ekranı telefonda açılsın.",
+    "en": "Tap a tool and its real screen opens on the phone."
+  },
+  "isin_baslik": {
+    "yer": "İşin sahnesi: başlık",
+    "tr": "İşini seç, defter ona göre kurulsun",
+    "en": "Pick your work and the book sets itself up"
+  },
+  "isin_alt": {
+    "yer": "İşin sahnesi: alt metin",
+    "tr": "Listede yoksan \"Başka bir iş\" ile başlarsın. Sonradan değiştirince kayıtların silinmez.",
+    "en": "Not on the list? Start with \"Something else\". Changing it later deletes nothing."
+  },
+  "telefon_ad": {
+    "yer": "Ekran okuyucu: telefon",
+    "tr": "Eloran Mini çalışan bir telefon",
+    "en": "A phone running Eloran Mini"
+  },
+  "telefon_geri": {
+    "yer": "Ekran okuyucu: telefonun ana ekranı",
+    "tr": "Telefonun ana ekranına dön",
+    "en": "Back to the phone home screen"
+  },
+  "sayfa_degistir": {
+    "yer": "Ekran okuyucu: ana ekran sayfası",
+    "tr": "Ana ekranın diğer sayfası",
+    "en": "Other home screen page"
   }
 }

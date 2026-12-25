@@ -1,9 +1,34 @@
 [
-  {"soru": "Eloran Mini ücretli mi?", "cevap": "Ücretsiz sürümle ayda 100 randevuya kadar kullanabilirsin. İlk 14 gün tüm Pro özellikleri ücretsiz açık. Daha fazlası için Pro'yu bir kez satın alırsın; abonelik yok."},
-  {"soru": "Hangi meslekler için uygun?", "cevap": "Tek başına, randevuyla çalışan herkes için: berber ve kuaför, güzellik ve bakım, özel ders, spor ve antrenörlük, danışmanlık ve koçluk, dövme ve piercing, fotoğraf ve çekim, tamir ve temizlik. Listede yoksan \"Başka bir iş\" seçeneğiyle başlarsın. Sektörünü sonra değiştirebilirsin, kayıtların silinmez."},
-  {"soru": "İnternet ya da üyelik gerekiyor mu?", "cevap": "Hayır. Uygulama telefonunda, internetsiz çalışır ve hesap açman gerekmez. İnternet yalnızca Pro satın alırken, güncelleme ararken ve WhatsApp mesajı gönderirken gerekir."},
-  {"soru": "Müşterilerimin bilgileri nerede saklanıyor?", "cevap": "Yalnızca senin telefonunda. Bize gönderilmez, biz de göremeyiz. Pro ile yedek dosyası alıp yeni telefonunda geri yükleyebilirsin; yedek almadan uygulamayı silersen kayıtlar da silinir."},
-  {"soru": "WhatsApp mesajları otomatik mi gidiyor?", "cevap": "Hayır. Uygulama mesajı hazırlar ve WhatsApp'ı açar, gönder tuşuna sen basarsın. Böylece mesaj kendi numarandan gider ve ek ücret yoktur."},
-  {"soru": "Ekibim var, birden fazla çalışanla kullanabilir miyim?", "cevap": "Eloran Mini tek başına çalışanlar için tasarlandı. Ekipli işletmeler için çalışan panelleri olan Eloran'ı öneriyoruz."},
-  {"soru": "Pro satın alımımı yeni telefona taşıyabilir miyim?", "cevap": "Evet. Aynı Google hesabıyla giriş yaptığın telefonda Pro ekranındaki \"Satın alımı geri yükle\" düğmesiyle Pro yeniden açılır."}
+  {
+    "soru": "Eloran Mini ücretli mi?",
+    "cevap": "Ücretsiz sürümle ayda 100 randevuya kadar kullanabilirsin. İlk 14 gün tüm Pro özellikleri ücretsiz açık. Daha fazlası için Pro'yu bir kez satın alırsın; abonelik yok."
+  },
+  {
+    "soru": "Hangi meslekler için uygun?",
+    "cevap": "Tek başına, randevuyla çalışan herkes için: berber ve kuaför, güzellik ve bakım, özel ders, spor ve antrenörlük, danışmanlık ve koçluk, dövme ve piercing, fotoğraf ve çekim, tamir ve temizlik. Listede yoksan \"Başka bir iş\" seçeneğiyle başlarsın. Sektörünü sonra değiştirebilirsin, kayıtların silinmez."
+  },
+  {
+    "soru": "İnternet ya da üyelik gerekiyor mu?",
+    "cevap": "Hayır. Uygulama telefonunda, internetsiz çalışır ve hesap açman gerekmez. İnternet yalnızca Pro satın alırken, güncelleme ararken ve WhatsApp mesajı gönderirken gerekir."
+  },
+  {
+    "soru": "Müşterilerimin bilgileri nerede saklanıyor?",
+    "cevap": "Yalnızca senin telefonunda. Bize gönderilmez, biz de göremeyiz. Yedek dosyası alıp yeni telefonunda geri yükleyebilirsin, bu ücretsiz. Yedek almadan uygulamayı silersen kayıtlar da silinir."
+  },
+  {
+    "soru": "WhatsApp mesajları otomatik mi gidiyor?",
+    "cevap": "Hayır. Uygulama mesajı hazırlar ve WhatsApp'ı açar, gönder tuşuna sen basarsın. Böylece mesaj kendi numarandan gider ve ek ücret yoktur."
+  },
+  {
+    "soru": "Widget'ı ana ekrana nasıl eklerim?",
+    "cevap": "Uygulamada Menü > Ana ekran widgetleri bölümünü aç ve \"Ana ekrana ekle\" düğmesine dokun. Telefonun ana ekranında boş bir yere uzun basıp listeden Eloran Mini'yi de seçebilirsin."
+  },
+  {
+    "soru": "Ekibim var, birden fazla çalışanla kullanabilir miyim?",
+    "cevap": "Eloran Mini tek başına çalışanlar için tasarlandı. Ekipli işletmeler için çalışan panelleri olan Eloran'ı öneriyoruz."
+  },
+  {
+    "soru": "Pro satın alımımı yeni telefona taşıyabilir miyim?",
+    "cevap": "Evet. Aynı Google hesabıyla giriş yaptığın telefonda Pro ekranındaki \"Satın alımı geri yükle\" düğmesiyle Pro yeniden açılır."
+  }
 ]

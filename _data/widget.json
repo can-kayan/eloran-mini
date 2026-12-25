@@ -1,0 +1,364 @@
+{
+ "tr": {
+  "title": "Can Erkek Kuaförü",
+  "headline": "Bugün · {n} randevu kaldı",
+  "empty": "Bugün başka randevu yok",
+  "more": "+{n} randevu daha",
+  "free": "En erken boş: {saat}",
+  "noFree": "Bugün boş saat kalmadı",
+  "stale": "Güncel liste için uygulamayı aç",
+  "ask": true,
+  "cur": {
+   "sign": "₺",
+   "group": ".",
+   "point": ","
+  },
+  "money": {
+   "date": "2027-01-11",
+   "earned": 300
+  },
+  "unpaid": {
+   "total": 2200,
+   "list": [
+    {
+     "name": "Emre Kaya",
+     "amount": 1200
+    },
+    {
+     "name": "Ali Çelik",
+     "amount": 400
+    },
+    {
+     "name": "Murat Şahin",
+     "amount": 400
+    },
+    {
+     "name": "Hakan Aydın",
+     "amount": 200
+    }
+   ]
+  },
+  "x": {
+   "next": "Sıradaki",
+   "noNext": "Yaklaşan randevu yok",
+   "running": "Şu an",
+   "over": "Bitti: geldi mi?",
+   "moreAsk": "+{n} bekliyor",
+   "came": "Geldi",
+   "paid": "Geldi, ödedi",
+   "unpaid": "Geldi, ödemedi",
+   "noshow": "Gelmedi",
+   "call": "Ara",
+   "open": "Aç",
+   "undo": "Geri al",
+   "tomorrow": "Yarın · {n} randevu",
+   "noTomorrow": "Yarın için randevu yok",
+   "remind": "Hatırlatmaları gönder",
+   "freeTitle": "Boş saatler",
+   "today": "Bugün",
+   "unpaidTitle": "Ödenmemiş",
+   "noUnpaid": "Kimsenin borcu yok",
+   "moneyTitle": "Bugünün kasası",
+   "toCome": "Beklenen: {x}",
+   "qNew": "Randevu",
+   "qVoice": "Sesle",
+   "qFree": "Boş saat",
+   "qLate": "Gecikme"
+  },
+  "days": [
+   {
+    "date": "2027-01-11",
+    "label": "bugün",
+    "items": [
+     {
+      "id": "a0",
+      "time": "09:30",
+      "end": "10:00",
+      "name": "Mehmet Yılmaz",
+      "svc": "Saç kesimi",
+      "st": "d"
+     },
+     {
+      "id": "a1",
+      "time": "11:00",
+      "end": "11:45",
+      "name": "Emre Kaya",
+      "svc": "Saç + sakal",
+      "due": 400
+     },
+     {
+      "id": "a2",
+      "time": "14:00",
+      "end": "14:30",
+      "name": "Burak Demir",
+      "svc": "Saç kesimi",
+      "due": 300
+     },
+     {
+      "id": "a3",
+      "time": "16:00",
+      "end": "16:15",
+      "name": "Ali Çelik",
+      "svc": "Sakal",
+      "due": 150
+     },
+     {
+      "id": "a4",
+      "time": "17:30",
+      "end": "18:15",
+      "name": "Murat Şahin",
+      "svc": "Saç + sakal",
+      "due": 400
+     }
+    ],
+    "slots": [
+     "14:30",
+     "14:45",
+     "15:00",
+     "15:15",
+     "16:15",
+     "16:30",
+     "16:45",
+     "18:15",
+     "18:30",
+     "18:45",
+     "19:00",
+     "19:15",
+     "19:30",
+     "19:45",
+     "20:00",
+     "20:15"
+    ]
+   },
+   {
+    "date": "2027-01-12",
+    "label": "yarın",
+    "items": [
+     {
+      "id": "a5",
+      "time": "10:00",
+      "end": "10:45",
+      "name": "Hakan Aydın",
+      "svc": "Saç + sakal",
+      "due": 400
+     },
+     {
+      "id": "a6",
+      "time": "11:30",
+      "end": "12:00",
+      "name": "Emre Kaya",
+      "svc": "Saç kesimi",
+      "due": 300
+     },
+     {
+      "id": "a7",
+      "time": "15:00",
+      "end": "15:30",
+      "name": "Mehmet Yılmaz",
+      "svc": "Saç kesimi",
+      "due": 300
+     }
+    ],
+    "slots": [
+     "09:00",
+     "09:15",
+     "10:45",
+     "12:00",
+     "13:30",
+     "13:45",
+     "14:00",
+     "14:15",
+     "15:30",
+     "15:45",
+     "16:00",
+     "16:15",
+     "16:30",
+     "16:45",
+     "17:00",
+     "17:15"
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Leo Barber",
+  "headline": "Today · {n} appointments left",
+  "empty": "No more appointments today",
+  "more": "+{n} more appointments",
+  "free": "Earliest free: {saat}",
+  "noFree": "No free slots left today",
+  "stale": "Open the app for the current list",
+  "ask": true,
+  "cur": {
+   "sign": "€",
+   "group": ",",
+   "point": "."
+  },
+  "money": {
+   "date": "2027-01-11",
+   "earned": 18
+  },
+  "unpaid": {
+   "total": 142,
+   "list": [
+    {
+     "name": "Lucas Martin",
+     "amount": 72
+    },
+    {
+     "name": "Oliver Brown",
+     "amount": 28
+    },
+    {
+     "name": "Thomas Wilson",
+     "amount": 28
+    },
+    {
+     "name": "Henry Clark",
+     "amount": 14
+    }
+   ]
+  },
+  "x": {
+   "next": "Next",
+   "noNext": "No upcoming appointments",
+   "running": "Now",
+   "over": "Finished: did they come?",
+   "moreAsk": "+{n} waiting",
+   "came": "Came",
+   "paid": "Came, paid",
+   "unpaid": "Came, not paid",
+   "noshow": "No-show",
+   "call": "Call",
+   "open": "Open",
+   "undo": "Restore",
+   "tomorrow": "Tomorrow · {n} appointments",
+   "noTomorrow": "No appointments tomorrow",
+   "remind": "Send the reminders",
+   "freeTitle": "Free times",
+   "today": "Today",
+   "unpaidTitle": "Unpaid",
+   "noUnpaid": "Nobody owes you",
+   "moneyTitle": "Today's cash",
+   "toCome": "Still to come: {x}",
+   "qNew": "Appointment",
+   "qVoice": "By voice",
+   "qFree": "Free times",
+   "qLate": "Running late"
+  },
+  "days": [
+   {
+    "date": "2027-01-11",
+    "label": "today",
+    "items": [
+     {
+      "id": "a0",
+      "time": "09:30",
+      "end": "10:00",
+      "name": "James Miller",
+      "svc": "Haircut",
+      "st": "d"
+     },
+     {
+      "id": "a1",
+      "time": "11:00",
+      "end": "11:45",
+      "name": "Lucas Martin",
+      "svc": "Hair + beard",
+      "due": 28
+     },
+     {
+      "id": "a2",
+      "time": "14:00",
+      "end": "14:30",
+      "name": "Daniel Smith",
+      "svc": "Haircut",
+      "due": 18
+     },
+     {
+      "id": "a3",
+      "time": "16:00",
+      "end": "16:15",
+      "name": "Oliver Brown",
+      "svc": "Beard",
+      "due": 12
+     },
+     {
+      "id": "a4",
+      "time": "17:30",
+      "end": "18:15",
+      "name": "Thomas Wilson",
+      "svc": "Hair + beard",
+      "due": 28
+     }
+    ],
+    "slots": [
+     "14:30",
+     "14:45",
+     "15:00",
+     "15:15",
+     "16:15",
+     "16:30",
+     "16:45",
+     "18:15",
+     "18:30",
+     "18:45",
+     "19:00",
+     "19:15",
+     "19:30",
+     "19:45",
+     "20:00",
+     "20:15"
+    ]
+   },
+   {
+    "date": "2027-01-12",
+    "label": "tomorrow",
+    "items": [
+     {
+      "id": "a5",
+      "time": "10:00",
+      "end": "10:45",
+      "name": "Henry Clark",
+      "svc": "Hair + beard",
+      "due": 28
+     },
+     {
+      "id": "a6",
+      "time": "11:30",
+      "end": "12:00",
+      "name": "Lucas Martin",
+      "svc": "Haircut",
+      "due": 18
+     },
+     {
+      "id": "a7",
+      "time": "15:00",
+      "end": "15:30",
+      "name": "James Miller",
+      "svc": "Haircut",
+      "due": 18
+     }
+    ],
+    "slots": [
+     "09:00",
+     "09:15",
+     "10:45",
+     "12:00",
+     "13:30",
+     "13:45",
+     "14:00",
+     "14:15",
+     "15:30",
+     "15:45",
+     "16:00",
+     "16:15",
+     "16:30",
+     "16:45",
+     "17:00",
+     "17:15"
+    ]
+   }
+  ]
+ }
+}

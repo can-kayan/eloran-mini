@@ -5,62 +5,111 @@
 {%- else %}{% assign slogan = a.slogan %}{% assign alt_slogan = a.alt_slogan %}{% assign fiyat = a.pro_fiyat %}{% assign lansman = a.pro_lansman_fiyat %}{% assign ozellikler = site.data.ozellikler %}{% assign sss = site.data.sss %}{% assign haber = "/duyurular/" %}{% assign destek = "/destek/" %}{% endif -%}
 {%- include aktif.html -%}
 {%- assign one = aktif | where: "one_cikan", true | first -%}
-{%- if one %}
-<div class="serit"><div class="kap"><strong>{% if dil == "en" %}{{ one.baslik_en | escape }}{% else %}{{ one.baslik | escape }}{% endif %}</strong> <a href="{{ haber | relative_url }}#d-{{ one.id }}">{{ m.duyuru_oku[dil] | escape }} →</a></div></div>
-{%- endif %}
-<section class="hero">
-  <div class="kap hero-ic">
-    <div class="hero-metin">
-      <p class="ust-etiket">{{ m.ust_etiket[dil] | escape }}</p>
-      <h1>{{ slogan | escape }}</h1>
-      <p class="buyuk">{{ alt_slogan | escape }}</p>
-      {% include magaza.html %}
-      <p class="kucuk">{{ m.deneme_notu[dil] | replace: "[gun]", a.deneme_gun | replace: "[limit]", a.ucretsiz_limit | escape }}</p>
+{%- assign t = site.data.tanitim -%}
+<div class="vitrin">
+  <div class="telefon" id="telefon" role="group" aria-label="{{ m.telefon_ad[dil] | escape }}">
+    <div class="cam">
+      <div class="durum" aria-hidden="true"><span>12:10</span><svg viewBox="0 0 46 14"><path d="M1 12h2V9H1zm4 0h2V7H5zm4 0h2V4H9zm4 0h2V1h-2z"/><rect x="24" y="2" width="18" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="26" y="4" width="11" height="6" rx="1.5"/><path d="M43.5 5v4c1 0 1.5-.8 1.5-2s-.5-2-1.5-2z"/></svg></div>
+      <div class="ev" id="ev">
+        <div class="ev-sayfa" data-sayfa="1">
+          <div class="w w-next" data-w="next"></div>
+          <div class="w w-kare" data-w="unpaid"></div>
+          <div class="w w-kare" data-w="free"></div>
+          <div class="w w-kisa" data-w="money"></div>
+          <button class="uyg" type="button" data-ekran="ajanda"><img src="{{ '/assets/img/ikon-512.png' | relative_url }}" alt="" width="56" height="56"><span>{{ a.uygulama_adi | escape }}</span></button>
+          <div class="w w-quick" data-w="quick"></div>
+        </div>
+        <div class="ev-sayfa" data-sayfa="2">
+          <div class="w w-gun" data-w="today"></div>
+          <div class="w w-gun" data-w="tomorrow"></div>
+        </div>
+        <button class="noktalar" type="button" id="noktalar" aria-label="{{ m.sayfa_degistir[dil] | escape }}"><i></i><i></i></button>
+      </div>
+      <div class="uygulama" id="uygulama"><img src="{{ '/assets/img/uygulama/' | append: dil | append: '/ajanda.webp' | relative_url }}" alt="" width="720" height="1464"></div>
+      <button class="cubuk" type="button" id="cubuk" aria-label="{{ m.telefon_geri[dil] | escape }}"><i></i></button>
     </div>
-    <div class="hero-gorsel">
-      <div class="tel-arka">{% if dil == "en" %}{% include en/tel-kazanc.html %}{% else %}{% include tel-kazanc.html %}{% endif %}</div>
-      <div class="tel-on">{% if dil == "en" %}{% include en/tel-ajanda.html %}{% else %}{% include tel-ajanda.html %}{% endif %}</div>
+  </div>
+</div>
+<script type="application/json" id="veri">{{ site.data.widget[dil] | jsonify }}</script>
+
+<section class="sahne" id="basla" data-ad="{{ a.uygulama_adi | escape }}">
+  <div class="metin">
+    {%- if one %}
+    <a class="haber" href="{{ haber | relative_url }}#d-{{ one.id }}"><b>{% if dil == "en" %}{{ one.baslik_en | escape }}{% else %}{{ one.baslik | escape }}{% endif %}</b> <span>{{ m.duyuru_oku[dil] | escape }}</span></a>
+    {%- endif %}
+    <h1>{{ slogan | escape }}</h1>
+    <p class="buyuk">{{ alt_slogan | escape }}</p>
+    {% include magaza.html %}
+    <p class="kucuk">{{ m.deneme_notu[dil] | replace: "[gun]", a.deneme_gun | replace: "[limit]", a.ucretsiz_limit | escape }}</p>
+  </div>
+  <p class="ipucu">{{ m.telefon_ipucu[dil] | escape }}</p>
+</section>
+
+<section class="sahne" id="widget" data-ad="{{ m.menu_widget[dil] | escape }}">
+  <div class="metin">
+    <h2>{{ m.widget_baslik[dil] | escape }}</h2>
+    <p class="alt-baslik">{{ m.widget_alt[dil] | escape }}</p>
+    <div class="secim secim-w" data-grup="widget">
+      {%- for x in t.widgetler %}
+      <button type="button" data-w="{{ x.id }}" data-sayfa="{{ x.sayfa }}" data-boyut="{{ x.boyut }}" data-metin="{{ x[dil].metin | escape }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ x[dil].ad | escape }}</button>
+      {%- endfor %}
+    </div>
+  </div>
+  <div class="yan" aria-live="polite">
+    <div class="boyut" id="w-boyut" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="yan-boyut" id="w-olcu">{{ t.widgetler[0].boyut }}</p>
+    <p class="yan-metin" id="w-metin">{{ t.widgetler[0][dil].metin | escape }}</p>
+    <p class="kucuk">{{ m.widget_boyut[dil] | escape }}</p>
+  </div>
+  <noscript><ul>{% for x in t.widgetler %}<li><b>{{ x[dil].ad | escape }}</b>: {{ x[dil].metin | escape }}</li>{% endfor %}</ul></noscript>
+</section>
+
+<section class="sahne" id="menu" data-ad="{{ m.menu_menu[dil] | escape }}">
+  <div class="metin">
+    <h2>{{ m.araclar_baslik[dil] | escape }}</h2>
+    <p class="alt-baslik">{{ m.araclar_alt[dil] | escape }}</p>
+    <div class="secim secim-m" data-grup="menu">
+      {%- for x in t.araclar %}
+      <button type="button" data-ekran="{{ x.id }}" data-metin="{{ x[dil].metin | escape }}" aria-pressed="false"><svg aria-hidden="true"><use href="#i-{{ x.ikon }}"/></svg><span>{{ x[dil].ad | escape }}</span>{% if x.pro %}<em>Pro</em>{% endif %}</button>
+      {%- endfor %}
+    </div>
+    <p class="secim-metin" id="m-metin" aria-live="polite"></p>
+    <noscript><ul>{% for x in t.araclar %}<li><b>{{ x[dil].ad | escape }}</b>: {{ x[dil].metin | escape }}</li>{% endfor %}</ul></noscript>
+  </div>
+</section>
+
+<section class="sahne" id="isin" data-ad="{{ m.menu_isin[dil] | escape }}">
+  <div class="metin">
+    <h2>{{ m.isin_baslik[dil] | escape }}</h2>
+    <p class="alt-baslik">{{ m.isin_alt[dil] | escape }}</p>
+    <div class="secim secim-i" data-grup="isin">
+      {%- for x in t.isler %}
+      <button type="button" data-ekran="is-{{ x.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"><svg aria-hidden="true"><use href="#i-{{ x.ikon }}"/></svg><span><b>{{ x[dil].ad | escape }}</b><small>{{ x[dil].metin | escape }}</small></span></button>
+      {%- endfor %}
+    </div>
+    <p class="secim-metin" id="i-metin" aria-live="polite">{{ t.isler[0][dil].metin | escape }}</p>
+  </div>
+</section>
+
+<section class="sahne" id="ozellikler" data-ad="{{ m.ozellikler[dil] | escape }}">
+  <div class="metin">
+    <h2>{{ m.ozellik_baslik[dil] | escape }}</h2>
+    <div class="acilir">
+      {%- for o in ozellikler %}
+      {%- case o.ikon %}{% when "ayar" %}{% assign ek = "panel" %}{% when "mesaj" %}{% assign ek = "hatirlat" %}{% when "para" %}{% assign ek = "kasa" %}{% when "kisi" %}{% assign ek = "musteri" %}{% when "geri" %}{% assign ek = "bekleme" %}{% when "paket" %}{% assign ek = "paket" %}{% when "yedek" %}{% assign ek = "aktar" %}{% when "kilit" %}{% assign ek = "kilit" %}{% else %}{% assign ek = "ajanda" %}{% endcase %}
+      <details name="ozellik" data-ekran="{{ ek }}"{% if forloop.first %} open{% endif %}><summary><span class="ikon" aria-hidden="true">{% include ikon.html ad=o.ikon %}</span>{{ o.baslik | escape }}{% if o.pro %} <em>Pro</em>{% endif %}</summary><p>{{ o.metin | escape }}</p></details>
+      {%- endfor %}
     </div>
   </div>
 </section>
 
-<section class="kap kanit" aria-label="{{ m.one_cikanlar[dil] }}">
-  <div><b>{{ m.kanit_1[dil] | escape }}</b><span>{{ m.kanit_1_alt[dil] | escape }}</span></div>
-  <div><b>{{ m.kanit_2[dil] | escape }}</b><span>{{ m.kanit_2_alt[dil] | escape }}</span></div>
-  <div><b>{{ m.kanit_3[dil] | escape }}</b><span>{{ m.kanit_3_alt[dil] | escape }}</span></div>
-  <div><b>{{ m.kanit_4[dil] | escape }}</b><span>{{ m.kanit_4_alt[dil] | escape }}</span></div>
-</section>
-
-<section id="ozellikler" class="kap blok">
-  <h2>{{ m.ozellik_baslik[dil] | escape }}</h2>
-  <p class="alt-baslik">{{ m.ozellik_alt[dil] | escape }}</p>
-  <div class="izgara">
-    {%- for o in ozellikler %}
-    <div class="kart">
-      <div class="ikon" aria-hidden="true">{% include ikon.html ad=o.ikon %}</div>
-      <h3>{{ o.baslik | escape }}{% if o.pro %} <span class="rozet">Pro</span>{% endif %}</h3>
-      <p>{{ o.metin | escape }}</p>
-    </div>
-    {%- endfor %}
-  </div>
-</section>
-
-<section class="koyu">
-  <div class="kap">
-    <h2>{{ m.bakis_baslik[dil] | escape }}</h2>
-    <div class="galeri">
-      <figure>{% if dil == "en" %}{% include en/tel-ajanda.html %}{% else %}{% include tel-ajanda.html %}{% endif %}<figcaption><b>{{ m.bakis_1[dil] | escape }}</b>{{ m.bakis_1_alt[dil] | escape }}</figcaption></figure>
-      <figure>{% if dil == "en" %}{% include en/tel-whatsapp.html %}{% else %}{% include tel-whatsapp.html %}{% endif %}<figcaption><b>{{ m.bakis_2[dil] | escape }}</b>{{ m.bakis_2_alt[dil] | escape }}</figcaption></figure>
-      <figure>{% if dil == "en" %}{% include en/tel-kazanc.html %}{% else %}{% include tel-kazanc.html %}{% endif %}<figcaption><b>{{ m.bakis_3[dil] | escape }}</b>{{ m.bakis_3_alt[dil] | escape }}</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="fiyat" class="kap blok">
+<section class="sahne" id="fiyat" data-ad="{{ m.fiyat[dil] | escape }}">
+  <div class="genis">
   <h2>{{ m.fiyat_baslik[dil] | escape }}</h2>
   <p class="alt-baslik">{{ m.fiyat_alt[dil] | escape }}</p>
-  <div class="fiyatlar">
-    <div class="fiyat">
+  <div class="fiyatlar" data-secili="pro">
+    <div class="plan-sec"><button type="button" data-plan="ucretsiz" aria-pressed="false">{{ m.ucretsiz[dil] | escape }}</button><button type="button" data-plan="pro" aria-pressed="true">Pro</button></div>
+    <div class="fiyat" data-plan="ucretsiz">
       <h3>{{ m.ucretsiz[dil] | escape }}</h3>
       <p class="tutar">{{ m.ucretsiz_tutar[dil] | escape }}</p>
       {% assign liste = m.ucretsiz_liste[dil] | replace: "[limit]", a.ucretsiz_limit | escape | newline_to_br | split: "<br />" -%}
@@ -69,7 +118,7 @@
         <li>{{ y }}</li>{% endif %}{% endfor %}
       </ul>
     </div>
-    <div class="fiyat vurgu">
+    <div class="fiyat vurgu" data-plan="pro">
       <h3>Pro <span class="rozet">{{ m.tek_sefer[dil] | escape }}</span></h3>
       {%- if fiyat == nil or fiyat == "" %}
       <p class="tutar tutar-yazi">{{ m.fiyat_magazada[dil] | escape }}</p>
@@ -87,33 +136,30 @@
       </ul>
     </div>
   </div>
-  <p class="orta kucuk">{{ m.fiyat_dip[dil] | replace: "[gun]", a.deneme_gun | escape }}</p>
-</section>
-
-{%- if aktif.size > 0 %}
-<section class="kap blok">
-  <h2>{{ m.duyurular[dil] | escape }}</h2>
-  <div class="duyurular">
-    {%- for d in aktif limit: 3 %}{% include duyuru.html d=d %}{% endfor %}
+  <p class="kucuk">{{ m.fiyat_dip[dil] | replace: "[gun]", a.deneme_gun | escape }}</p>
+  <ul class="kanit">
+    <li><b>{{ m.kanit_1[dil] | escape }}</b> {{ m.kanit_1_alt[dil] | escape }}</li>
+    <li><b>{{ m.kanit_2[dil] | escape }}</b> {{ m.kanit_2_alt[dil] | escape }}</li>
+    <li><b>{{ m.kanit_3[dil] | escape }}</b> {{ m.kanit_3_alt[dil] | escape }}</li>
+    <li><b>{{ m.kanit_4[dil] | escape }}</b> {{ m.kanit_4_alt[dil] | escape }}</li>
+  </ul>
   </div>
-  <p class="orta"><a href="{{ haber | relative_url }}">{{ m.duyuru_tumu[dil] | escape }} →</a></p>
-</section>
-{%- endif %}
-
-<section id="sss" class="kap blok dar">
-  <h2>{{ m.sss_baslik[dil] | escape }}</h2>
-  <p class="alt-baslik">{{ m.sss_alt[dil] | escape }} <a href="{{ destek | relative_url }}">{{ m.sss_yaz[dil] | escape }}</a>.</p>
-  {%- for s in sss %}
-  <details><summary>{{ s.soru | escape }}</summary><p>{{ s.cevap | escape }}</p></details>
-  {%- endfor %}
 </section>
 
-<section class="kap blok">
-  <div class="eloran">
+<section class="sahne" id="sss" data-ad="{{ m.menu_sss[dil] | escape }}">
+  <div class="genis iki">
     <div>
-      <h2>{{ m.ekip_baslik[dil] | escape }}</h2>
-      <p>{{ m.ekip_metin[dil] | escape }}</p>
+      <h2>{{ m.sss_baslik[dil] | escape }}</h2>
+      <p class="alt-baslik">{{ m.sss_alt[dil] | escape }} <a href="{{ destek | relative_url }}">{{ m.sss_yaz[dil] | escape }}</a>.</p>
+      <div class="ekip"><h3>{{ m.ekip_baslik[dil] | escape }}</h3><p>{{ m.ekip_metin[dil] | escape }} <a href="{{ a.eloran_url }}">eloran.app</a></p></div>
     </div>
-    <a class="btn btn-acik" href="{{ a.eloran_url }}">eloran.app →</a>
+    <div class="acilir">
+      {%- for s in sss %}
+      <details name="soru"><summary>{{ s.soru | escape }}</summary><p>{{ s.cevap | escape }}</p></details>
+      {%- endfor %}
+    </div>
   </div>
+  {% include altbilgi.html %}
 </section>
+<button class="devam" id="devam" type="button"><span>{{ m.devam[dil] | escape }}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+{% include simgeler.html %}

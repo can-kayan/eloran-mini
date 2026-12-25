@@ -13,11 +13,15 @@
   },
   {
     "soru": "Where is my customers' information kept?",
-    "cevap": "Only on your phone. It is not sent to us and we cannot see it. With Pro you can save a backup file and restore it on a new phone. If you delete the app without a backup, your records are deleted too."
+    "cevap": "Only on your phone. It is not sent to us and we cannot see it. You can save a backup file for free and restore it on a new phone. If you delete the app without a backup, your records are deleted too."
   },
   {
     "soru": "Are WhatsApp messages sent automatically?",
     "cevap": "No. The app prepares the message and opens WhatsApp, and you tap send. The message goes from your own number at no extra cost."
+  },
+  {
+    "soru": "How do I add a widget?",
+    "cevap": "In the app, open Menu > Home screen widgets and tap \"Add to home screen\". You can also press and hold an empty spot on your home screen and pick Eloran Mini from the list."
   },
   {
     "soru": "I have a team. Can several people use it?",

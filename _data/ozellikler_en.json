@@ -8,7 +8,7 @@
   {
     "ikon": "takvim",
     "baslik": "Your day on one screen",
-    "metin": "Choose the service and the time, and the appointment is ready. The app catches clashes. Repeating appointments, breaks, days off and a month view are there too.",
+    "metin": "Choose the service and the time, and the appointment is ready. The app catches clashes. Repeating appointments, breaks, days off and a month view are there too. With Pro, just say it.",
     "pro": false
   },
   {
@@ -43,9 +43,9 @@
   },
   {
     "ikon": "yedek",
-    "baslik": "Backups and reports",
-    "metin": "Save a backup file or back up every night to a folder you choose. Export your income as Excel or PDF.",
-    "pro": true
+    "baslik": "Easy to move in, safe to keep",
+    "metin": "Bring your customers from Excel, PDF, a contacts file or a photo of your paper book. Saving a backup file is free. Pro backs up every night.",
+    "pro": false
   },
   {
     "ikon": "kilit",

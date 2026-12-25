@@ -8,7 +8,7 @@
   {
     "ikon": "takvim",
     "baslik": "Günün randevuları tek ekranda",
-    "metin": "Hizmeti ve saati seç, randevu hazır. Çakışanı uygulama yakalar. Tekrarlayan randevu, mola, kapalı gün ve ay görünümü de var.",
+    "metin": "Hizmeti ve saati seç, randevu hazır. Çakışanı uygulama yakalar. Tekrarlayan randevu, mola, resmî tatiller ve ay görünümü de var. Pro ile söyle, o yazsın.",
     "pro": false
   },
   {
@@ -43,9 +43,9 @@
   },
   {
     "ikon": "yedek",
-    "baslik": "Yedek ve raporlar",
-    "metin": "Yedek dosyası al ya da her gece seçtiğin klasöre otomatik yedekle. Kasanı Excel veya PDF olarak dışa aktar.",
-    "pro": true
+    "baslik": "Kolay geçiş, güvenli yedek",
+    "metin": "Müşterilerini Excel, PDF, rehber dosyası ya da defterinin fotoğrafından aktar. Yedek dosyası almak ücretsiz. Pro ile her gece otomatik yedek.",
+    "pro": false
   },
   {
     "ikon": "kilit",

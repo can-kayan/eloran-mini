@@ -9,7 +9,7 @@
 <html lang="{{ dil }}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ baslik | strip }}</title>
 <meta name="description" content="{{ aciklama | strip | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -34,38 +34,36 @@
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
 <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png">
 <link rel="apple-touch-icon" href="{{ '/assets/img/ikon-512.png' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<link rel="preload" href="{{ '/assets/font/gabarito-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{%- if page.sahne %}
+<link rel="stylesheet" href="{{ '/assets/css/tanitim.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/assets/js/tanitim.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{%- endif %}
 </head>
-<body>
+<body{% if page.sahne %} class="tanitim" data-sahne="basla" data-dil="{{ dil }}"{% else %} class="sayfa"{% endif %}>
 <a class="atla" href="#icerik">{{ m.icerige_gec[dil] }}</a>
 <header class="ust">
   <div class="kap ust-ic">
     <a class="logo" href="{{ kok | relative_url }}"><img src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="36" height="36"><span>Eloran <b>Mini</b></span></a>
-    <nav aria-label="{{ m.ana_menu[dil] }}">
-      <a href="{{ kok | relative_url }}#ozellikler">{{ m.ozellikler[dil] | escape }}</a>
-      <a href="{{ kok | relative_url }}#fiyat">{{ m.fiyat[dil] | escape }}</a>
-      {%- assign menu = sayfalar | where: "menude", true | sort: "sira" -%}
-      {%- for s in menu %}<a href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.menu_adi | default: s.baslik }}</a>{% endfor %}
-      <a class="dil" href="{{ page.karsilik | default: diger_kok | relative_url }}" hreflang="{{ diger }}" lang="{{ diger }}">{{ diger_adi }}</a>
+    <nav class="gezinti" aria-label="{{ m.ana_menu[dil] }}">
+      <a href="{{ kok | relative_url }}#widget">{% include gezinti-ikon.html ad="widget" %}{{ m.menu_widget[dil] | escape }}</a>
+      <a href="{{ kok | relative_url }}#menu">{% include gezinti-ikon.html ad="menu" %}{{ m.menu_menu[dil] | escape }}</a>
+      <a href="{{ kok | relative_url }}#isin">{% include gezinti-ikon.html ad="isin" %}{{ m.menu_isin[dil] | escape }}</a>
+      <a href="{{ kok | relative_url }}#ozellikler">{% include gezinti-ikon.html ad="ozellikler" %}{{ m.ozellikler[dil] | escape }}</a>
+      <a href="{{ kok | relative_url }}#fiyat">{% include gezinti-ikon.html ad="fiyat" %}{{ m.fiyat[dil] | escape }}</a>
+      <a href="{{ kok | relative_url }}#sss">{% include gezinti-ikon.html ad="sss" %}{{ m.menu_sss[dil] | escape }}</a>
     </nav>
+    <div class="ust-sag">
+      {%- assign menu = sayfalar | where: "menude", true | sort: "sira" -%}
+      {%- for s in menu %}<a class="ek" href="{{ s.url | relative_url }}"{% if page.url == s.url %} aria-current="page"{% endif %}>{{ s.menu_adi | default: s.baslik }}</a>{% endfor %}
+      <a class="dil" href="{{ page.karsilik | default: diger_kok | relative_url }}" hreflang="{{ diger }}" lang="{{ diger }}">{{ diger_adi }}</a>
+    </div>
   </div>
 </header>
 <main id="icerik">
 {{ content }}
 </main>
-<footer class="alt">
-  <div class="kap alt-ic">
-    <div>
-      <a class="logo" href="{{ kok | relative_url }}"><img src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="32" height="32"><span>Eloran <b>Mini</b></span></a>
-      <p>{{ m.alt_metin[dil] | escape }}<br>{{ m.alt_ekip[dil] | escape }} <a href="{{ a.eloran_url }}">{{ m.alt_eloran[dil] | escape }}</a></p>
-    </div>
-    <nav aria-label="{{ m.alt_menu[dil] }}">
-      {%- assign alt = sayfalar | where: "altbilgide", true | sort: "sira" -%}
-      {%- for s in alt %}<a href="{{ s.url | relative_url }}">{{ s.menu_adi | default: s.baslik }}</a>{% endfor %}
-      <a href="{{ haber | relative_url }}">{{ m.duyurular[dil] | escape }}</a>
-    </nav>
-  </div>
-  <div class="kap telif">© {{ 'now' | date: "%Y" }} Eloran · {{ m.cerez[dil] | escape }}</div>
-</footer>
+{% unless page.sahne %}{% include altbilgi.html %}{% endunless %}
 </body>
 </html>

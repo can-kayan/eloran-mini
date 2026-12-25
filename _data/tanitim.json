@@ -1,0 +1,403 @@
+{
+  "widgetler": [
+    {
+      "id": "next",
+      "boyut": "4×2",
+      "sayfa": 1,
+      "tr": {
+        "ad": "Sıradaki müşteri",
+        "metin": "\"Geldi, ödedi\" ya da \"Gelmedi\" düğmeleriyle uygulamayı açmadan işaretle. Öncesinde yaz veya ara."
+      },
+      "en": {
+        "ad": "Next customer",
+        "metin": "Mark \"Came, paid\" or \"No-show\" without opening the app. Before that, write or call."
+      }
+    },
+    {
+      "id": "unpaid",
+      "boyut": "2×2",
+      "sayfa": 1,
+      "tr": {
+        "ad": "Ödenmemiş",
+        "metin": "Kimin ne kadar borcu var, hep önünde."
+      },
+      "en": {
+        "ad": "Unpaid",
+        "metin": "Who owes how much, always in sight."
+      }
+    },
+    {
+      "id": "free",
+      "boyut": "2×2",
+      "sayfa": 1,
+      "tr": {
+        "ad": "Boş saatler",
+        "metin": "Boş saate dokun, o saate randevu yaz."
+      },
+      "en": {
+        "ad": "Free times",
+        "metin": "Tap a free time to book it."
+      }
+    },
+    {
+      "id": "money",
+      "boyut": "2×1",
+      "sayfa": 1,
+      "tr": {
+        "ad": "Bugünün kasası",
+        "metin": "Bugün gelen para ve beklenen tutar."
+      },
+      "en": {
+        "ad": "Today's cash",
+        "metin": "What came in today and what is still expected."
+      }
+    },
+    {
+      "id": "quick",
+      "boyut": "4×1",
+      "sayfa": 1,
+      "tr": {
+        "ad": "Hızlı düğmeler",
+        "metin": "Yeni randevu, sesle ekleme, boş saat ve gecikme tek dokunuşta."
+      },
+      "en": {
+        "ad": "Quick buttons",
+        "metin": "New appointment, voice, free times and running late in one tap."
+      }
+    },
+    {
+      "id": "today",
+      "boyut": "4×2",
+      "sayfa": 2,
+      "tr": {
+        "ad": "Bugünün randevuları",
+        "metin": "Bugün kalanlar ve en erken boş saat. Geleni yanındaki işaretle kapat."
+      },
+      "en": {
+        "ad": "Today's appointments",
+        "metin": "What is left today and the next free time. Close the ones who came with the tick beside them."
+      }
+    },
+    {
+      "id": "tomorrow",
+      "boyut": "4×2",
+      "sayfa": 2,
+      "tr": {
+        "ad": "Yarının randevuları",
+        "metin": "Akşamdan yarını gör, hatırlatmalara tek dokunuşla geç."
+      },
+      "en": {
+        "ad": "Tomorrow's appointments",
+        "metin": "See tomorrow the evening before, with one tap to the reminders."
+      }
+    }
+  ],
+  "araclar": [
+    {
+      "id": "bos",
+      "ikon": "flash",
+      "pro": false,
+      "tr": {
+        "ad": "Boş saat bul",
+        "metin": "En erken boş saati bulur, dokununca o saate randevu açar."
+      },
+      "en": {
+        "ad": "Find a free slot",
+        "metin": "Finds the earliest free time and books it with a tap."
+      }
+    },
+    {
+      "id": "cevap",
+      "ikon": "chatbubble-ellipses",
+      "pro": false,
+      "tr": {
+        "ad": "Mesaja cevap",
+        "metin": "\"Yarın yeriniz var mı?\" mesajını okur, boş saatlerini bulup cevabı yazar."
+      },
+      "en": {
+        "ad": "Quick reply",
+        "metin": "Reads \"are you free tomorrow?\", finds your free times and writes the answer."
+      }
+    },
+    {
+      "id": "hatirlat",
+      "ikon": "logo-whatsapp",
+      "pro": false,
+      "tr": {
+        "ad": "Hatırlatmalar",
+        "metin": "Yarının hatırlatmalarını sırayla gönderirsin, cevap vermeyeni görürsün."
+      },
+      "en": {
+        "ad": "Reminders",
+        "metin": "Send tomorrow's reminders one after another and see who has not answered."
+      }
+    },
+    {
+      "id": "odenmeyen",
+      "ikon": "wallet",
+      "pro": false,
+      "tr": {
+        "ad": "Ödenmeyenler",
+        "metin": "Kalan borcu gör, ödemeyi al ya da WhatsApp'tan nazikçe hatırlat."
+      },
+      "en": {
+        "ad": "Unpaid",
+        "metin": "See what is left, take the payment or send a polite reminder."
+      }
+    },
+    {
+      "id": "geldimi",
+      "ikon": "help-circle",
+      "pro": false,
+      "tr": {
+        "ad": "Geldi mi, ödedi mi?",
+        "metin": "Biten randevuyu tek dokunuşla kapatırsın, kasa kendiliğinden doğru kalır."
+      },
+      "en": {
+        "ad": "Did they come, did they pay?",
+        "metin": "Close finished appointments in one tap and your cash stays right."
+      }
+    },
+    {
+      "id": "gecik",
+      "ikon": "walk",
+      "pro": false,
+      "tr": {
+        "ad": "Gecikiyorum",
+        "metin": "Kaç dakika geciktiğini seç, sıradakilere yeni saatlerini bildir."
+      },
+      "en": {
+        "ad": "Running late",
+        "metin": "Pick how late you are and tell the next customers their new times."
+      }
+    },
+    {
+      "id": "dogum",
+      "ikon": "gift",
+      "pro": false,
+      "tr": {
+        "ad": "Doğum günleri",
+        "metin": "Günü gelince hazır kutlama mesajı seni bekler."
+      },
+      "en": {
+        "ad": "Birthdays",
+        "metin": "On the day, a ready message is waiting for you."
+      }
+    },
+    {
+      "id": "paket",
+      "ikon": "albums",
+      "pro": true,
+      "tr": {
+        "ad": "Paketler",
+        "metin": "10 seanslık paket sat, kalanı uygulama saysın."
+      },
+      "en": {
+        "ad": "Packages",
+        "metin": "Sell a pack of 10 and let the app count what is left."
+      }
+    },
+    {
+      "id": "mola",
+      "ikon": "ban",
+      "pro": false,
+      "tr": {
+        "ad": "Mola ve kapalı gün",
+        "metin": "Kapattığın saat kimseye boş diye önerilmez. Resmî tatiller tek dokunuş."
+      },
+      "en": {
+        "ad": "Breaks and days off",
+        "metin": "Closed times are never offered to anyone as free."
+      }
+    },
+    {
+      "id": "geri",
+      "ikon": "heart",
+      "pro": true,
+      "tr": {
+        "ad": "Geri çağır",
+        "metin": "Uzun süredir gelmeyeni bulur, hazır mesajla davet edersin."
+      },
+      "en": {
+        "ad": "Win back",
+        "metin": "Finds customers you have not seen for a while and invites them back."
+      }
+    },
+    {
+      "id": "bekleme",
+      "ikon": "hourglass",
+      "pro": true,
+      "tr": {
+        "ad": "Bekleme listesi",
+        "metin": "Biri iptal edince o saate uyan kişiyi önüne getirir."
+      },
+      "en": {
+        "ad": "Waiting list",
+        "metin": "When someone cancels, it shows who fits that time."
+      }
+    },
+    {
+      "id": "gider",
+      "ikon": "trending-down",
+      "pro": true,
+      "tr": {
+        "ad": "Gider ekle",
+        "metin": "Malzeme, yol, kira. Kasada net kazancını görürsün."
+      },
+      "en": {
+        "ad": "Add expense",
+        "metin": "Supplies, travel, rent. Your cash screen shows the net income."
+      }
+    },
+    {
+      "id": "ses",
+      "ikon": "mic",
+      "pro": true,
+      "tr": {
+        "ad": "Sesle randevu",
+        "metin": "\"Yarın saat beşte Hakan\" de, formu o doldursun, sen onayla."
+      },
+      "en": {
+        "ad": "Voice booking",
+        "metin": "Say \"tomorrow at 5 for Henry\". It fills the form, you confirm."
+      }
+    },
+    {
+      "id": "fiyat",
+      "ikon": "pricetags",
+      "pro": false,
+      "tr": {
+        "ad": "Fiyat listesi",
+        "metin": "Fiyatlarını şık bir görsel yapıp durumunda paylaş."
+      },
+      "en": {
+        "ad": "Price list",
+        "metin": "Turns your prices into a picture to share on your status."
+      }
+    },
+    {
+      "id": "kasa",
+      "ikon": "stats-chart",
+      "pro": false,
+      "tr": {
+        "ad": "Kasa",
+        "metin": "Günlük, haftalık, aylık ve yıllık gelir. Gider ve net kazanç Pro ile."
+      },
+      "en": {
+        "ad": "Cash",
+        "metin": "Income by day, week, month and year. Expenses and net income with Pro."
+      }
+    },
+    {
+      "id": "yedek",
+      "ikon": "share",
+      "pro": false,
+      "tr": {
+        "ad": "Dışa aktar ve yedekle",
+        "metin": "Yedek dosyası ücretsiz. Pro ile Excel ve PDF rapor."
+      },
+      "en": {
+        "ad": "Export and back up",
+        "metin": "The backup file is free. Excel and PDF reports with Pro."
+      }
+    }
+  ],
+  "isler": [
+    {
+      "id": "barber",
+      "ikon": "cut",
+      "tr": {
+        "ad": "Berber ve kuaför",
+        "metin": "Fiyat listesi, mesaja cevap ve sesle randevu açık gelir."
+      },
+      "en": {
+        "ad": "Barber and hair",
+        "metin": "Price list, quick reply and voice booking are switched on."
+      }
+    },
+    {
+      "id": "beauty",
+      "ikon": "sparkles",
+      "tr": {
+        "ad": "Güzellik ve bakım",
+        "metin": "Paketler, seans sayımı ve müşteri fotoğrafları açık gelir."
+      },
+      "en": {
+        "ad": "Beauty and care",
+        "metin": "Packages, session counting and customer photos are switched on."
+      }
+    },
+    {
+      "id": "tutor",
+      "ikon": "book",
+      "tr": {
+        "ad": "Özel ders",
+        "metin": "Müşteri yerine öğrenci, randevu yerine ders yazar. Veli bilgisi ve online ders linki hazır."
+      },
+      "en": {
+        "ad": "Private lessons",
+        "metin": "It says student and lesson. Parent contact and the online link are ready."
+      }
+    },
+    {
+      "id": "trainer",
+      "ikon": "barbell",
+      "tr": {
+        "ad": "Spor ve antrenörlük",
+        "metin": "Danışan ve seans der. Paket ve haftalık tekrar açık gelir."
+      },
+      "en": {
+        "ad": "Sports and coaching",
+        "metin": "It says client and session. Packages and weekly repeats are switched on."
+      }
+    },
+    {
+      "id": "coach",
+      "ikon": "chatbubbles",
+      "tr": {
+        "ad": "Danışmanlık ve koçluk",
+        "metin": "Online görüşme linkin hatırlatmaya eklenir, görüşme danışanın takvimine düşer."
+      },
+      "en": {
+        "ad": "Consulting",
+        "metin": "Your online link goes into the reminder, and clients can save the session to their calendar."
+      }
+    },
+    {
+      "id": "tattoo",
+      "ikon": "brush",
+      "tr": {
+        "ad": "Dövme ve piercing",
+        "metin": "Kapora iste, kalan ödemeyi takip et, tasarımı müşterinin kartına koy."
+      },
+      "en": {
+        "ad": "Tattoo and piercing",
+        "metin": "Ask for a deposit, track what is left, keep the design on the customer's card."
+      }
+    },
+    {
+      "id": "photo",
+      "ikon": "camera",
+      "tr": {
+        "ad": "Fotoğraf ve çekim",
+        "metin": "Randevu yerine çekim yazar, ay görünümüyle açılır, boş hafta sonunu gösterir."
+      },
+      "en": {
+        "ad": "Photography",
+        "metin": "It says shoot, opens on the month and shows your next free weekend."
+      }
+    },
+    {
+      "id": "repair",
+      "ikon": "construct",
+      "tr": {
+        "ad": "Tamir ve temizlik",
+        "metin": "Sıradaki işin adresi, yol tarifi ve \"yoldayım\" mesajı en üstte durur."
+      },
+      "en": {
+        "ad": "Repair and cleaning",
+        "metin": "The next address, directions and an \"on my way\" message sit at the top."
+      }
+    }
+  ]
+}
