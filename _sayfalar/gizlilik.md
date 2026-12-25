@@ -5,7 +5,7 @@ aciklama: Eloran Mini uygulamasının ve mini.eloran.app sitesinin gizlilik poli
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 24 Aralık 2026
+guncelleme: 25 Aralık 2026
 korumali: true
 karsilik: /en/privacy/
 ---
@@ -23,7 +23,7 @@ Bu politika, **{{ a.magaza_basligi }}** mobil uygulamasının ("uygulama") ve **
 Aşağıdaki bilgiler, siz girerseniz, yalnızca cihazınızda uygulamanın kendi kayıtlarında saklanır:
 
 - İşletme adınız, çalışma saatleriniz, hizmetleriniz, fiyatlarınız, IBAN'ınız ve görüşme bağlantınız
-- Müşterilerinizin adı, telefon numarası, adresi, notları ve fotoğrafları
+- Müşterilerinizin adı, telefon numarası, adresi, doğum günü (gün ve ay), tanıtım mesajı izni, notları ve fotoğrafları
 - Öğrenci gibi kişiler için veli adı ve telefonu
 - Randevular, ödemeler, kaporalar, paketler, giderler ve bekleme listesi
 
@@ -38,7 +38,7 @@ Android uygulaması rehber izni istemez. "Rehberden seç" düğmesi telefonunuzu
 Kamera iznini yalnızca siz fotoğraf çekmek istediğinizde kullanırız:
 
 - **Müşteri fotoğrafı:** Eklediğiniz fotoğraf cihazınızda saklanır. Yedek dosyası alırsanız fotoğraflar da dosyaya girer.
-- **Listeden içe aktarma:** Kâğıt listenin fotoğrafı veya PDF dosyası cihazınızda okunur, uygulama kayıtlarına eklenmez. Yalnızca onayladığınız isim ve numaralar kaydedilir.
+- **Fotoğraftan içe aktarma:** Randevu defterinizin veya fiyat listenizin fotoğrafı ya da PDF dosyası cihazınızda okunur, uygulama kayıtlarına eklenmez. Yalnızca onayladığınız müşteri, randevu ve hizmet bilgileri kaydedilir.
 
 ## Google ML Kit (fotoğraftan yazı okuma)
 
@@ -58,15 +58,17 @@ Hatırlatma bildirimleri cihazınızda yerel olarak planlanır; bildirim sunucus
 
 ## WhatsApp soru yardımcısı (isteğe bağlı)
 
-Bu özellik kapalı gelir ve Android'in "Bildirim erişimi" iznini siz verirseniz çalışır. Android bu izinle telefondaki bütün bildirimleri uygulamaya iletir; uygulama WhatsApp dışındakileri işlemeden geçer. WhatsApp bildiriminde yalnızca gönderenin adına ve mesaj metnine bakar, metinde randevu sorusu varsa size boş saatlerinizi önerir.
+Bu özellik kapalı gelir ve Android'in "Bildirim erişimi" iznini siz verirseniz çalışır. Android bu izinle telefondaki bütün bildirimleri uygulamaya iletir; uygulama WhatsApp dışındakileri işlemeden geçer. WhatsApp bildiriminde yalnızca gönderenin adına ve mesaj metnine bakar, metinde randevu sorusu varsa size boş saatlerinizi önerir. Randevusu olan bir müşteriniz "geliyorum" ya da "gelemem" yazarsa bunu size bir bildirimle gösterir; randevu ancak siz dokununca işaretlenir.
 
 Mesajlar uygulamanın kayıtlarına yazılmaz ve cihaz dışına gönderilmez. Önerilen bir saate dokunursanız cevap WhatsApp'ınızdan gider; gönderenin adı ve seçtiğiniz saat randevu taslağı olarak cihazınızda saklanır. İzni istediğiniz an Android ayarlarından kapatabilirsiniz.
 
 ## Yedekleme
 
-"Yedek al" özelliği (Pro) verilerinizi bir dosyaya kaydeder. Bu dosyayı nereye göndereceğinizi (ör. Google Drive, e-posta, WhatsApp) siz seçersiniz; yedek dosyası sizin kontrolünüzdedir.
+"Yedek al" özelliği verilerinizi bir dosyaya kaydeder. Bu dosyayı nereye göndereceğinizi (ör. Google Drive, e-posta, WhatsApp) siz seçersiniz; yedek dosyası sizin kontrolünüzdedir.
 
-"Otomatik gece yedeği"ni açarsanız uygulama her gece seçtiğiniz klasöre bir yedek yazar ve son 7 dosyayı tutar. O klasörü bir bulut uygulaması eşitliyorsa dosya o hizmete de gider. Yedek dosyaları şifreli değildir; müşteri bilgisi içerdiği için güvenli bir yerde saklayın.
+"Otomatik gece yedeği"ni (Pro) açarsanız uygulama her gece seçtiğiniz klasöre bir yedek yazar ve son 7 dosyayı tutar. O klasörü bir bulut uygulaması eşitliyorsa dosya o hizmete de gider. Yedek dosyaları şifreli değildir; müşteri bilgisi içerdiği için güvenli bir yerde saklayın.
+
+Uygulama ayrıca güncellemelerden önce ve gün içinde kendi alanına, telefonunuzun içinde bir kopya alır. Bu kopyalar telefondan çıkmaz ve uygulama silinince silinir.
 
 ## Satın almalar
 

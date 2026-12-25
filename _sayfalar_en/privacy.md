@@ -5,7 +5,7 @@ aciklama: Privacy policy of the Eloran Mini app and the mini.eloran.app website.
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 24 December 2026
+guncelleme: 25 December 2026
 korumali: true
 karsilik: /gizlilik/
 ---
@@ -23,7 +23,7 @@ This policy explains what information the **{{ a.magaza_basligi_en }}** mobile a
 If you enter it, the following is stored only on your device, in the app's own records:
 
 - Your business name, working hours, services, prices, IBAN and meeting link
-- Your customers' names, phone numbers, addresses, notes and photos
+- Your customers' names, phone numbers, addresses, birthdays (day and month), promotional message consent, notes and photos
 - A parent or guardian's name and phone number, for example for students
 - Appointments, payments, deposits, packages, expenses and the waiting list
 
@@ -38,7 +38,7 @@ The Android app does not ask for the contacts permission. "Pick from contacts" o
 We use the camera permission only when you choose to take a photo:
 
 - **Customer photo:** A photo you add is stored on your device. If you save a backup file, photos are included in it.
-- **Import from a list:** A photo of a paper list or a PDF file is read on your device and is not added to the app's records. Only the names and numbers you confirm are saved.
+- **Import from a photo:** A photo of your appointment book or price list, or a PDF file, is read on your device and is not added to the app's records. Only the customers, appointments and services you confirm are saved.
 
 ## Google ML Kit (reading text from photos)
 
@@ -60,13 +60,17 @@ When you tap "Remind" or "Message", the app passes the message it prepared and t
 
 This feature is off by default and only works if you grant Android's "Notification access" permission. With this permission Android passes every notification on the phone to the app. The app skips all notifications that are not from WhatsApp without processing them. In a WhatsApp notification it looks only at the sender's name and the message text, and if the text asks about an appointment it suggests your free times.
 
+If a customer who has an appointment writes that they are coming or cannot come, the app shows you a notification; the appointment is marked only when you tap.
+
 Messages are not written to the app's records and are not sent off the device. If you tap a suggested time, the reply goes from your WhatsApp, and the sender's name and the time you chose are stored on your device as a draft appointment. You can turn the permission off in Android settings at any time.
 
 ## Backups
 
-"Back up now" (Pro) saves your data to a file. You choose where that file goes (for example Google Drive, email or WhatsApp), and the backup file is under your control.
+"Back up now" saves your data to a file. You choose where that file goes (for example Google Drive, email or WhatsApp), and the backup file is under your control.
 
-If you turn on "Automatic nightly backup", the app writes a backup every night to the folder you chose and keeps the last 7 files. If a cloud app syncs that folder, the file also goes to that service. Backup files are not encrypted. They contain customer information, so keep them somewhere safe.
+If you turn on "Automatic nightly backup" (Pro), the app writes a backup every night to the folder you chose and keeps the last 7 files. If a cloud app syncs that folder, the file also goes to that service. Backup files are not encrypted. They contain customer information, so keep them somewhere safe.
+
+The app also keeps a copy inside its own space on your phone, before updates and once a day. These copies never leave the phone and are deleted with the app.
 
 ## Purchases
 
