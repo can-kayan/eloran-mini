@@ -68,7 +68,7 @@ Mesajlar uygulamanın kayıtlarına yazılmaz ve cihaz dışına gönderilmez. �
 
 "Otomatik gece yedeği"ni (Pro) açarsanız uygulama her gece seçtiğiniz klasöre bir yedek yazar ve son 7 dosyayı tutar. O klasörü bir bulut uygulaması eşitliyorsa dosya o hizmete de gider. Yedek dosyaları şifreli değildir; müşteri bilgisi içerdiği için güvenli bir yerde saklayın.
 
-Uygulama ayrıca güncellemelerden önce ve gün içinde kendi alanına, telefonunuzun içinde bir kopya alır. Bu kopyalar telefondan çıkmaz ve uygulama silinince silinir.
+Uygulama ayrıca güncellemelerden önce ve günde bir kez kendi alanına, telefonunuzun içinde bir kopya alır. Bu kopyalar telefondan çıkmaz ve uygulama silinince silinir.
 
 ## Satın almalar
 
