@@ -255,11 +255,11 @@
       "pro": true,
       "tr": {
         "ad": "Sesle randevu",
-        "metin": "\"Yarın saat beşte Hakan\" de, formu o doldursun, sen onayla."
+        "metin": "\"Yarın saat beşte Doruk\" de, formu o doldursun, sen onayla."
       },
       "en": {
         "ad": "Voice booking",
-        "metin": "Say \"tomorrow at 5 for Henry\". It fills the form, you confirm."
+        "metin": "Say \"tomorrow at 5 for Hugo\". It fills the form, you confirm."
       }
     },
     {
@@ -399,5 +399,47 @@
         "metin": "The next address, directions and an \"on my way\" message sit at the top."
       }
     }
-  ]
+  ],
+  "levha": {
+    "gor": {
+      "tr": "Ekranı gör",
+      "en": "See the screen"
+    },
+    "kapat": {
+      "tr": "Kapat",
+      "en": "Close"
+    },
+    "onceki": {
+      "tr": "Önceki ekran",
+      "en": "Previous screen"
+    },
+    "sonraki": {
+      "tr": "Sonraki ekran",
+      "en": "Next screen"
+    },
+    "ekranlar": [
+      {
+        "id": "randevu",
+        "tr": {
+          "ad": "Randevu",
+          "metin": "Durumunu işaretle, hizmeti ya da saati tek dokunuşla değiştir."
+        },
+        "en": {
+          "ad": "Appointment",
+          "metin": "Mark the status, or change the service or the time with a tap."
+        }
+      },
+      {
+        "id": "yeni",
+        "tr": {
+          "ad": "Yeni randevu",
+          "metin": "Müşteriyi, hizmeti ve saati seç. Dolu saatler kapalı görünür."
+        },
+        "en": {
+          "ad": "New appointment",
+          "metin": "Pick the customer, the service and the time. Taken times are greyed out."
+        }
+      }
+    ]
+  }
 }

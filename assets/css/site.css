@@ -10,6 +10,7 @@
   --metin:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *{box-sizing:border-box}
+html{color-scheme:only light;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;font-family:var(--metin);font-size:1.0625rem;line-height:1.55;color:var(--yazi);background:var(--zemin);-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
@@ -69,7 +70,7 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--cizgi);pa
 .alt nav a{color:var(--yazi)}
 .telif{color:var(--soluk);font-size:.9rem;margin-top:18px}
 
-@media (max-width:899px){
+@media (max-width:899px),(max-height:499px){
   .ust-ic{height:56px;padding:0 18px}
   .logo{font-size:1.2rem}.logo img{width:32px;height:32px}
   .sayfa .gezinti{display:none}

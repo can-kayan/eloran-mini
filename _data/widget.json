@@ -1,6 +1,6 @@
 {
  "tr": {
-  "title": "Can Erkek Kuaförü",
+  "title": "Kırpık Berber",
   "headline": "Bugün · {n} randevu kaldı",
   "empty": "Bugün başka randevu yok",
   "more": "+{n} randevu daha",
@@ -21,19 +21,19 @@
    "total": 2200,
    "list": [
     {
-     "name": "Emre Kaya",
+     "name": "Poyraz Ulu",
      "amount": 1200
     },
     {
-     "name": "Ali Çelik",
+     "name": "Emir Sarıgöl",
      "amount": 400
     },
     {
-     "name": "Murat Şahin",
+     "name": "Bora Çınarlı",
      "amount": 400
     },
     {
-     "name": "Hakan Aydın",
+     "name": "Doruk Ilgaz",
      "amount": 200
     }
    ]
@@ -74,7 +74,7 @@
       "id": "a0",
       "time": "09:30",
       "end": "10:00",
-      "name": "Mehmet Yılmaz",
+      "name": "Rüzgâr Tunalı",
       "svc": "Saç kesimi",
       "st": "d"
      },
@@ -82,7 +82,7 @@
       "id": "a1",
       "time": "11:00",
       "end": "11:45",
-      "name": "Emre Kaya",
+      "name": "Poyraz Ulu",
       "svc": "Saç + sakal",
       "due": 400
      },
@@ -90,7 +90,7 @@
       "id": "a2",
       "time": "14:00",
       "end": "14:30",
-      "name": "Burak Demir",
+      "name": "Kuzey Yamaç",
       "svc": "Saç kesimi",
       "due": 300
      },
@@ -98,7 +98,7 @@
       "id": "a3",
       "time": "16:00",
       "end": "16:15",
-      "name": "Ali Çelik",
+      "name": "Emir Sarıgöl",
       "svc": "Sakal",
       "due": 150
      },
@@ -106,7 +106,7 @@
       "id": "a4",
       "time": "17:30",
       "end": "18:15",
-      "name": "Murat Şahin",
+      "name": "Bora Çınarlı",
       "svc": "Saç + sakal",
       "due": 400
      }
@@ -138,7 +138,7 @@
       "id": "a5",
       "time": "10:00",
       "end": "10:45",
-      "name": "Hakan Aydın",
+      "name": "Doruk Ilgaz",
       "svc": "Saç + sakal",
       "due": 400
      },
@@ -146,7 +146,7 @@
       "id": "a6",
       "time": "11:30",
       "end": "12:00",
-      "name": "Emre Kaya",
+      "name": "Poyraz Ulu",
       "svc": "Saç kesimi",
       "due": 300
      },
@@ -154,7 +154,7 @@
       "id": "a7",
       "time": "15:00",
       "end": "15:30",
-      "name": "Mehmet Yılmaz",
+      "name": "Rüzgâr Tunalı",
       "svc": "Saç kesimi",
       "due": 300
      }
@@ -181,7 +181,7 @@
   ]
  },
  "en": {
-  "title": "Leo Barber",
+  "title": "Snipwell Barbers",
   "headline": "Today · {n} appointments left",
   "empty": "No more appointments today",
   "more": "+{n} more appointments",
@@ -202,19 +202,19 @@
    "total": 142,
    "list": [
     {
-     "name": "Lucas Martin",
+     "name": "Milo Hartwell",
      "amount": 72
     },
     {
-     "name": "Oliver Brown",
+     "name": "Oscar Penrose",
      "amount": 28
     },
     {
-     "name": "Thomas Wilson",
+     "name": "Theo Larkin",
      "amount": 28
     },
     {
-     "name": "Henry Clark",
+     "name": "Hugo Vance",
      "amount": 14
     }
    ]
@@ -255,7 +255,7 @@
       "id": "a0",
       "time": "09:30",
       "end": "10:00",
-      "name": "James Miller",
+      "name": "Jasper Quill",
       "svc": "Haircut",
       "st": "d"
      },
@@ -263,7 +263,7 @@
       "id": "a1",
       "time": "11:00",
       "end": "11:45",
-      "name": "Lucas Martin",
+      "name": "Milo Hartwell",
       "svc": "Hair + beard",
       "due": 28
      },
@@ -271,7 +271,7 @@
       "id": "a2",
       "time": "14:00",
       "end": "14:30",
-      "name": "Daniel Smith",
+      "name": "Felix Thorne",
       "svc": "Haircut",
       "due": 18
      },
@@ -279,7 +279,7 @@
       "id": "a3",
       "time": "16:00",
       "end": "16:15",
-      "name": "Oliver Brown",
+      "name": "Oscar Penrose",
       "svc": "Beard",
       "due": 12
      },
@@ -287,7 +287,7 @@
       "id": "a4",
       "time": "17:30",
       "end": "18:15",
-      "name": "Thomas Wilson",
+      "name": "Theo Larkin",
       "svc": "Hair + beard",
       "due": 28
      }
@@ -319,7 +319,7 @@
       "id": "a5",
       "time": "10:00",
       "end": "10:45",
-      "name": "Henry Clark",
+      "name": "Hugo Vance",
       "svc": "Hair + beard",
       "due": 28
      },
@@ -327,7 +327,7 @@
       "id": "a6",
       "time": "11:30",
       "end": "12:00",
-      "name": "Lucas Martin",
+      "name": "Milo Hartwell",
       "svc": "Haircut",
       "due": 18
      },
@@ -335,7 +335,7 @@
       "id": "a7",
       "time": "15:00",
       "end": "15:30",
-      "name": "James Miller",
+      "name": "Jasper Quill",
       "svc": "Haircut",
       "due": 18
      }

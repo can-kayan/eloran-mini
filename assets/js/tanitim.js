@@ -3,7 +3,7 @@
   'use strict';
   const kok = document.documentElement, govde = document.body;
   const $ = (s, k = document) => k.querySelector(s), $$ = (s, k = document) => [...k.querySelectorAll(s)];
-  const sakin = matchMedia('(prefers-reduced-motion: reduce)'), genisMi = matchMedia('(min-width: 900px)');
+  const sakin = matchMedia('(prefers-reduced-motion: reduce)'), genisMi = matchMedia('(min-width: 900px) and (min-height: 500px)');
   kok.classList.add('js', 'acilis');
   setTimeout(() => kok.classList.remove('acilis'), 2000);
 
@@ -68,7 +68,7 @@
   const para = n => veri.cur.sign + String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, veri.cur.group);
   let durum = { gun: veri.days[0].items, kazanc: veri.money.earned, borc: veri.unpaid.list }, onceki = null;
   const boy = { today: 236, tomorrow: 196 };
-  const ac = (ad, e) => ekranAc(ad, e.currentTarget);
+  const ac = (ad, e) => genisMi.matches ? ekranAc(ad, e.currentTarget) : levhaAc(ad, null, $('[data-grup=widget] [aria-pressed=true]'));
 
   function isaretle(id, sonuc) {
     const r = durum.gun.find(i => i.id === id); onceki = durum;
@@ -135,32 +135,34 @@
   /* ---------- sahneler ---------- */
   const sahneler = $$('.sahne'), adlar = sahneler.map(s => s.id), baglar = $$('.gezinti a'), vitrin = $('.vitrin');
   const YER = { basla: .715, widget: .525, menu: .77, isin: .24, ozellikler: .77 };
-  let simdiki = '', odak = 'next', kaydir = 0;
+  let simdiki = '', odak = 'next', levha = null;
 
   function yerlestir() {
     if (!simdiki) return;
-    const W = innerWidth, H = innerHeight, genis = genisMi.matches; let o, sx, sy, ust = 0;
+    const W = innerWidth, H = innerHeight, genis = genisMi.matches; let o, sx, sy;
     const sahne = $('#' + simdiki);
     if (genis) {
       o = Math.min(1, (H - 72 - 36) / 798, W * .27 / 376); sy = 72 + (H - 72 - 798 * o) / 2 - 6; sx = W * (YER[simdiki] ?? .77) - 188 * o;
       if (!(simdiki in YER)) sy = H + 60;
     } else {
-      o = Math.min(.95, (W - 56) / 376); sx = (W - 376 * o) / 2;
-      const son = simdiki === 'widget' ? $('.yan', sahne) : $('.metin', sahne);
-      if (son && simdiki !== 'ozellikler') {
-        // sahnenin kayma animasyonundan bağımsız ölçü
-        ust = sahne.offsetTop + son.offsetTop + son.offsetHeight + 16;
-        const alan = H - 62 - ust, pay = Math.max(0, 798 * o - alan + 12);
-        sy = ust; kaydir = 0;
-        if (simdiki === 'widget') { const w = $(`.w[data-w=${odak}]`, ev); kaydir = Math.min(pay, Math.max(0, (w.offsetTop + w.offsetParent.offsetTop + w.offsetHeight / 2 + 8) * o - alan / 2)); }
-        sy -= kaydir;
-      } else sy = H + 60;
+      // küçük ekran: önizleme hep bütün görünür, kalan yere sığacak kadar küçülür
+      const yatik = W > H, sol = yatik ? W / 2 : 0, en = W - sol, taban = H - $('.gezinti').offsetHeight;
+      const alt = e => sahne.offsetTop + e.offsetTop + e.offsetHeight; // sahnenin kayma animasyonundan bağımsız ölçü
+      if (levha) {
+        const tepe = yatik ? 12 : $('.perde-ust').offsetHeight + 12;
+        o = Math.min(1, (en - 112) / 376, (H - tepe - 14) / 798); sx = sol + (en - 376 * o) / 2; sy = tepe + (H - 14 - tepe - 798 * o) / 2;
+      } else if (simdiki === 'basla') {
+        const tepe = yatik ? 60 : alt($('.metin', sahne)) + 14;
+        o = Math.min(.95, (en - 56) / 376, Math.max(.2, (taban - tepe - 12) / 798)); sx = sol + (en - 376 * o) / 2; sy = tepe + Math.max(0, (taban - 12 - tepe - 798 * o) / 2);
+      } else if (simdiki === 'widget') {
+        const tepe = yatik ? 60 : alt($('.yan', sahne)) + 14, w = $(`.w[data-w=${odak}]`, ev), y = { today: 236, tomorrow: 196 }[odak] || w.offsetHeight;
+        o = Math.min(1.75, (en - 36) / w.offsetWidth, (taban - tepe - 20) / y);
+        sx = sol + en / 2 - (w.offsetLeft + w.offsetParent.offsetLeft + 8 + w.offsetWidth / 2) * o;
+        sy = tepe + (taban - tepe) * .46 - (w.offsetTop + w.offsetParent.offsetTop + 8 + y / 2) * o;
+      } else { o = .8; sx = (W - 376 * o) / 2; sy = H + 60; }
     }
-    const kes = !genis && kaydir > 1 && simdiki === 'widget' ? `linear-gradient(transparent ${ust - 12}px, #000 ${ust + 16}px)` : '';
-    vitrin.style.maskImage = kes; vitrin.style.webkitMaskImage = kes;
-    vitrin.style.clipPath = kes ? `inset(${ust - 12}px 0 0 0)` : ''; // maske dokunmayı kesmez, bu keser
     telefon.style.transform = `translate(${sx}px,${sy}px) scale(${o})`;
-    telefon.inert = !(genis ? simdiki in YER : simdiki in YER && simdiki !== 'ozellikler');
+    telefon.inert = !(genis ? simdiki in YER : !levha && simdiki === 'widget');
     olc();
   }
   function olc() {
@@ -169,6 +171,7 @@
 
   function sahneAc(ad, { gecmis = true, odakla = false } = {}) {
     if (!adlar.includes(ad)) ad = 'basla';
+    if (levha) levhaKapat();
     if (ad === simdiki) return;
     const yeni = adlar.indexOf(ad);
     sahneler.forEach((s, i) => { s.classList.toggle('acik', i === yeni); s.classList.toggle('once', i < yeni); s.inert = i !== yeni; });
@@ -182,6 +185,7 @@
     ev.classList.toggle('odak', ad === 'widget');
     if (ad === 'basla') { eveDon(); sayfaAc(1); }
     if (ad === 'widget') { eveDon(); widgetSec(odak); }
+    if (!genisMi.matches && ad !== 'basla' && ad !== 'widget') { ekranAc('menu'); return; }
     if (ad === 'menu') { secimiBirak('menu'); ekranAc('menu'); $$('#menu [data-ekran]').forEach(b => hazirla(b.dataset.ekran)); }
     if (ad === 'isin') { ekranAc($('#isin [aria-pressed=true]').dataset.ekran); $$('#isin [data-ekran]').forEach(b => hazirla(b.dataset.ekran)); }
     if (ad === 'ozellikler') { const d = $('#ozellikler details[open]') || $('#ozellikler details'); if (d) ekranAc(d.dataset.ekran); }
@@ -203,13 +207,52 @@
     ciz(); yerlestir();
   }
   $$('[data-grup=widget] button').forEach(b => b.addEventListener('click', () => widgetSec(b.dataset.w)));
-  $$('[data-grup=menu] button').forEach(b => b.addEventListener('click', () => { bas('menu', b); $('#m-metin').textContent = b.dataset.metin; $('#menu').classList.remove('bos'); ekranAc(b.dataset.ekran); yerlestir(); }));
-  $$('[data-grup=isin] button').forEach(b => b.addEventListener('click', () => { bas('isin', b); $('#i-metin').textContent = $('small', b).textContent; ekranAc(b.dataset.ekran); yerlestir(); }));
-  $$('#ozellikler details').forEach(d => d.addEventListener('toggle', () => { if (d.open && simdiki === 'ozellikler') ekranAc(d.dataset.ekran); setTimeout(olc, 380); }));
+  $$('[data-grup=menu] button').forEach(b => b.addEventListener('click', () => { if (!genisMi.matches) return levhaAc('menu', b); bas('menu', b); $('#m-metin').textContent = b.dataset.metin; $('#menu').classList.remove('bos'); ekranAc(b.dataset.ekran); yerlestir(); }));
+  $$('[data-grup=isin] button').forEach(b => b.addEventListener('click', () => { if (!genisMi.matches) return levhaAc('isin', b); bas('isin', b); $('#i-metin').textContent = $('small', b).textContent; ekranAc(b.dataset.ekran); yerlestir(); }));
+  $$('#ozellikler details').forEach(d => d.addEventListener('toggle', () => { if (d.open && simdiki === 'ozellikler' && genisMi.matches) ekranAc(d.dataset.ekran); setTimeout(olc, 380); }));
   $$('#sss details').forEach(d => d.addEventListener('toggle', () => setTimeout(olc, 380)));
   // eski tarayıcılarda da aynı anda tek madde açık kalır
   $$('.acilir').forEach(l => l.addEventListener('click', e => { const s = e.target.closest('summary'); if (s) $$('details[open]', l).forEach(d => { if (d !== s.parentElement) d.open = false; }); }));
   $$('.plan-sec button').forEach(b => b.addEventListener('click', () => { $('.fiyatlar').dataset.secili = b.dataset.plan; $$('.plan-sec button').forEach(c => c.setAttribute('aria-pressed', String(c === b))); olc(); }));
+
+  $$('.gor').forEach(b => b.addEventListener('click', () => levhaAc('ozellikler', b.closest('details'), b)));
+
+  /* küçük ekran: seçilen uygulama ekranı tam boy açılır */
+  const perde = $('#perde'), EK = JSON.parse($('#ekranlar').textContent);
+  function levhaListe(grup) {
+    if (grup in EK) return [{ el: null, ekran: grup, ...EK[grup] }];
+    const arac = $(`[data-grup=menu] [data-ekran=${grup}]`); // widgetten açılan tek ekran
+    if (arac) return levhaListe('menu').filter(k => k.el === arac).map(k => ({ ...k, el: null }));
+    if (grup === 'ozellikler') return $$('#ozellikler details').map(d => ({ el: d, ekran: d.dataset.ekran, ad: $('summary', d).childNodes[1].textContent.trim(), metin: $('p', d).textContent }));
+    return $$(`[data-grup=${grup}] button`).map(b => ({ el: b, ekran: b.dataset.ekran, ad: $(grup === 'menu' ? 'span' : 'b', b).textContent, metin: b.dataset.metin || $('small', b).textContent }));
+  }
+  function levhaYaz() {
+    const { liste, sira } = levha, k = liste[sira];
+    $('#perde-ad').textContent = k.ad; $('#perde-metin').textContent = k.metin;
+    $('#perde-geri').hidden = sira === 0; $('#perde-ileri').hidden = sira === liste.length - 1;
+    ekranAc(k.ekran); [sira - 1, sira + 1].forEach(i => liste[i] && hazirla(liste[i].ekran)); yerlestir();
+  }
+  function levhaAc(grup, secilen, donus = secilen) {
+    const liste = levhaListe(grup);
+    levha = { liste, sira: liste.findIndex(k => k.el === secilen), donus, kayit: false };
+    try { history.pushState({ levha: 1 }, ''); levha.kayit = true; } catch { /* gömülü önizleme */ }
+    govde.classList.add('levha'); perde.inert = false; $('#' + simdiki).inert = true; $('.ust').inert = true;
+    levhaYaz(); $('#perde-kapat').focus({ preventScroll: true });
+  }
+  function levhaKapat() {
+    if (!levha) return;
+    const { donus } = levha; levha = null;
+    govde.classList.remove('levha'); perde.inert = true; $('#' + simdiki).inert = false; $('.ust').inert = false;
+    if (simdiki === 'widget') eveDon();
+    yerlestir(); donus.focus({ preventScroll: true });
+  }
+  // telefonun geri tuşu da ekranı kapatır
+  const levhaCik = () => levha?.kayit ? history.back() : levhaKapat();
+  const levhaGit = yon => { const i = levha.sira + yon; if (levha.liste[i]) { levha.sira = i; levhaYaz(); } };
+  $('#perde-kapat').addEventListener('click', levhaCik);
+  $('#perde-geri').addEventListener('click', () => levhaGit(-1)); $('#perde-ileri').addEventListener('click', () => levhaGit(1));
+  genisMi.addEventListener('change', () => { levhaKapat(); const s = simdiki; telefonuHazirla(s); });
+  $('#basla').addEventListener('click', e => { if (!genisMi.matches && !e.target.closest('a,button,.metin')) sahneAc('widget'); });
 
   /* gezinme: menü, düğme, tekerlek, klavye, parmak */
   const git = yon => { const i = adlar.indexOf(simdiki) + yon; if (i >= 0 && i < adlar.length) sahneAc(adlar[i]); };
@@ -220,11 +263,11 @@
     if (a.hash && !adlar.includes(a.hash.slice(1))) return;
     e.preventDefault(); sahneAc(a.hash.slice(1) || 'basla', { odakla: true });
   });
-  addEventListener('popstate', () => sahneAc(location.hash.slice(1), { gecmis: false }));
+  addEventListener('popstate', () => { if (levha) return levhaKapat(); sahneAc(location.hash.slice(1), { gecmis: false }); });
   const sinirda = yon => { const s = $('#' + simdiki); return yon > 0 ? s.scrollTop + s.clientHeight >= s.scrollHeight - 3 : s.scrollTop <= 3; };
   let sonOlay = 0, birikim = 0, kilit = 0;
   addEventListener('wheel', e => {
-    if (e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    if (levha || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
     const t = performance.now(), yeniHareket = t - sonOlay > 160; sonOlay = t;
     if (yeniHareket) birikim = 0;
     const yon = Math.sign(e.deltaY);
@@ -236,6 +279,7 @@
   }, { passive: true });
   addEventListener('keydown', e => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (levha) { if (e.key === 'Escape') levhaCik(); if (e.key === 'ArrowLeft') levhaGit(-1); if (e.key === 'ArrowRight') levhaGit(1); return; }
     const yon = { PageDown: 1, ArrowDown: 1, PageUp: -1, ArrowUp: -1 }[e.key];
     if (e.key === 'Escape') return eveDon();
     if (e.key === 'Home') { e.preventDefault(); return sahneAc(adlar[0]); }
@@ -244,11 +288,16 @@
     if (sinirda(yon)) { e.preventDefault(); git(yon); } else if (e.key.startsWith('Arrow')) $('#' + simdiki).scrollBy({ top: yon * 80 });
   });
   let bx = 0, by = 0, kenar = [false, false], telefonda = false;
-  addEventListener('touchstart', e => { const t = e.touches[0]; bx = t.clientX; by = t.clientY; kenar = [sinirda(1), sinirda(-1)]; telefonda = !!e.target.closest('#ev'); }, { passive: true });
+  addEventListener('touchstart', e => { const t = e.touches[0]; bx = t.clientX; by = t.clientY; kenar = [sinirda(1), sinirda(-1)]; telefonda = genisMi.matches ? !!e.target.closest('#ev') : simdiki === 'widget' && !e.target.closest('.secim'); }, { passive: true });
   addEventListener('touchend', e => {
     const t = e.changedTouches[0], dx = t.clientX - bx, dy = t.clientY - by;
+    const yana = Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4;
+    if (levha) { if (yana) levhaGit(dx < 0 ? 1 : -1); else if (dy > 90) levhaCik(); return; }
     if (Math.abs(dy) > 55 && Math.abs(dy) > Math.abs(dx) * 1.4) { if (dy < 0 ? kenar[0] : kenar[1]) git(dy < 0 ? 1 : -1); }
-    else if (telefonda && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) sayfaAc(dx < 0 ? 2 : 1);
+    else if (telefonda && yana) {
+      if (genisMi.matches) return sayfaAc(dx < 0 ? 2 : 1);
+      const d = $$('[data-grup=widget] button'), y = d[d.findIndex(b => b.dataset.w === odak) + (dx < 0 ? 1 : -1)]; if (y) widgetSec(y.dataset.w);
+    }
   }, { passive: true });
   sahneler.forEach(s => s.addEventListener('scroll', olc, { passive: true }));
   addEventListener('resize', yerlestir); genisMi.addEventListener('change', yerlestir);

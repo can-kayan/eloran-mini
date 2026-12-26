@@ -97,7 +97,7 @@
     <div class="acilir">
       {%- for o in ozellikler %}
       {%- case o.ikon %}{% when "ayar" %}{% assign ek = "panel" %}{% when "mesaj" %}{% assign ek = "hatirlat" %}{% when "para" %}{% assign ek = "kasa" %}{% when "kisi" %}{% assign ek = "musteri" %}{% when "geri" %}{% assign ek = "bekleme" %}{% when "paket" %}{% assign ek = "paket" %}{% when "yedek" %}{% assign ek = "aktar" %}{% when "kilit" %}{% assign ek = "kilit" %}{% else %}{% assign ek = "ajanda" %}{% endcase %}
-      <details name="ozellik" data-ekran="{{ ek }}"{% if forloop.first %} open{% endif %}><summary><span class="ikon" aria-hidden="true">{% include ikon.html ad=o.ikon %}</span>{{ o.baslik | escape }}{% if o.pro %} <em>Pro</em>{% endif %}</summary><p>{{ o.metin | escape }}</p></details>
+      <details name="ozellik" data-ekran="{{ ek }}"{% if forloop.first %} open{% endif %}><summary><span class="ikon" aria-hidden="true">{% include ikon.html ad=o.ikon %}</span>{{ o.baslik | escape }}{% if o.pro %} <em>Pro</em>{% endif %}</summary><div class="ic"><p>{{ o.metin | escape }}</p><button class="gor" type="button">{{ t.levha.gor[dil] | escape }}</button></div></details>
       {%- endfor %}
     </div>
   </div>
@@ -162,4 +162,13 @@
   {% include altbilgi.html %}
 </section>
 <button class="devam" id="devam" type="button"><span>{{ m.devam[dil] | escape }}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+<script type="application/json" id="ekranlar">{ {% for e in t.levha.ekranlar %}{{ e.id | jsonify }}: {{ e[dil] | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} }</script>
+<div class="perde" id="perde" role="dialog" aria-modal="true" aria-labelledby="perde-ad" aria-describedby="perde-metin" inert>
+  <div class="perde-ust">
+    <div><h2 id="perde-ad"></h2><p id="perde-metin"></p></div>
+    <button type="button" id="perde-kapat" aria-label="{{ t.levha.kapat[dil] | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <button class="perde-yon" type="button" id="perde-geri" aria-label="{{ t.levha.onceki[dil] | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button class="perde-yon" type="button" id="perde-ileri" aria-label="{{ t.levha.sonraki[dil] | escape }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
 {% include simgeler.html %}
