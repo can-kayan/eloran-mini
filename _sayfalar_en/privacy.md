@@ -5,7 +5,7 @@ aciklama: Privacy policy of the Eloran Mini app and the mini.eloran.app website.
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 25 December 2026
+guncelleme: 30 December 2026
 korumali: true
 karsilik: /gizlilik/
 ---
@@ -14,7 +14,7 @@ This policy explains what information the **{{ a.magaza_basligi_en }}** mobile a
 
 ## In short
 
-- The customers, appointments, payments and photos you enter are kept only **on your phone**. They are not sent to us.
+- The customers, appointments, payments and photos you enter are kept only **on your phone**. They are not sent to us. On iPhone they may be included in your own iCloud backup.
 - You do not need an account. The app has no server of ours and no ads.
 - The Google component that reads text from photos may send Google **technical usage information** only. Your photos and the text in them are not sent.
 
@@ -28,6 +28,8 @@ If you enter it, the following is stored only on your device, in the app's own r
 - Appointments, payments, deposits, packages, expenses and the waiting list
 
 We cannot access this data. Android's cloud backup is turned off for this app.
+
+On iPhone, your records may be included in your own iCloud backup if it is turned on. Appointments you write to the phone's calendar may also sync with your iCloud calendar. We cannot access this data.
 
 ## Contacts
 

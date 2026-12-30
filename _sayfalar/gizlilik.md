@@ -5,7 +5,7 @@ aciklama: Eloran Mini uygulamasının ve mini.eloran.app sitesinin gizlilik poli
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 25 Aralık 2026
+guncelleme: 30 Aralık 2026
 korumali: true
 karsilik: /en/privacy/
 ---
@@ -14,7 +14,7 @@ Bu politika, **{{ a.magaza_basligi }}** mobil uygulamasının ("uygulama") ve **
 
 ## Kısaca
 
-- Girdiğiniz müşteri, randevu, ödeme ve fotoğraf kayıtları yalnızca **sizin telefonunuzda** saklanır; bize gönderilmez.
+- Girdiğiniz müşteri, randevu, ödeme ve fotoğraf kayıtları yalnızca **sizin telefonunuzda** saklanır; bize gönderilmez. iPhone'da kendi iCloud yedeğinize dahil olabilir.
 - Hesap açmanız gerekmez. Uygulamanın bize ait bir sunucusu ve reklamı yoktur.
 - Fotoğraftan yazı okuyan Google parçası, Google'a yalnızca **teknik kullanım bilgisi** gönderebilir. Fotoğraflarınız ve okunan yazılar gönderilmez.
 
@@ -28,6 +28,8 @@ Aşağıdaki bilgiler, siz girerseniz, yalnızca cihazınızda uygulamanın kend
 - Randevular, ödemeler, kaporalar, paketler, giderler ve bekleme listesi
 
 Bu verilere biz erişemeyiz. Android'in bulut yedeği bu uygulama için kapalıdır.
+
+iPhone'da kayıtlarınız, açıksa kendi iCloud yedeğinize dahil olabilir. Telefon takvimine yazdığınız randevular da iCloud takviminizle eşitlenebilir. Bu verilere biz erişemeyiz.
 
 ## Rehber erişimi
 
