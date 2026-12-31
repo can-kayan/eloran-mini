@@ -5,7 +5,7 @@ aciklama: Privacy policy of the Eloran Mini app and the mini.eloran.app website.
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 30 December 2026
+guncelleme: 31 December 2026
 korumali: true
 karsilik: /gizlilik/
 ---
@@ -34,6 +34,8 @@ On iPhone, your records may be included in your own iCloud backup if it is turne
 ## Contacts
 
 The Android app does not ask for the contacts permission. "Pick from contacts" opens your phone's own contacts screen, and the app only receives the name and number of the person you choose. It cannot see the rest of your contacts.
+
+The iPhone app asks for the contacts permission for "Pick from contacts". The app only takes the name and number of the person you choose.
 
 ## Camera and photos
 

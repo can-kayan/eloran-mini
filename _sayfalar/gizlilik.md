@@ -5,7 +5,7 @@ aciklama: Eloran Mini uygulamasının ve mini.eloran.app sitesinin gizlilik poli
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 30 Aralık 2026
+guncelleme: 31 Aralık 2026
 korumali: true
 karsilik: /en/privacy/
 ---
@@ -34,6 +34,8 @@ iPhone'da kayıtlarınız, açıksa kendi iCloud yedeğinize dahil olabilir. Tel
 ## Rehber erişimi
 
 Android uygulaması rehber izni istemez. "Rehberden seç" düğmesi telefonunuzun kendi rehber ekranını açar; uygulamaya yalnızca seçtiğiniz kişinin adı ve numarası gelir. Rehberinizin geri kalanını uygulama göremez.
+
+iPhone uygulaması "Rehberden seç" için rehber izni ister. Uygulama yalnızca seçtiğiniz kişinin adını ve numarasını alır.
 
 ## Kamera ve fotoğraflar
 
