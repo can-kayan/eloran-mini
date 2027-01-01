@@ -5,7 +5,7 @@ aciklama: Eloran Mini'de verilerinizi nasıl silersiniz.
 menude: false
 altbilgide: true
 sira: 20
-guncelleme: 24 Aralık 2026
+guncelleme: 1 Ocak 2027
 korumali: true
 karsilik: /en/delete-data/
 ---
@@ -18,14 +18,14 @@ karsilik: /en/delete-data/
 2. Silmek istediğiniz müşteriye dokunun.
 3. En alttaki **Müşteriyi sil** düğmesine dokunup onaylayın.
 
-Müşteriyle birlikte ona ait randevular, paketler ve fotoğraflar da kalıcı olarak silinir.
+Müşteriyle birlikte ona ait randevular, paketler, fotoğraflar ve imzalı formlar da kalıcı olarak silinir.
 
 ## Tüm verileri silmek
 
 - **Android:** Ayarlar > Uygulamalar > Eloran Mini > Depolama > **Verileri temizle**, ya da uygulamayı kaldırın.
 - **iPhone:** Uygulama simgesine basılı tutun > **Uygulamayı Sil**.
 
-Bu işlemler randevuları, müşterileri, ödemeleri, fotoğrafları, notları ve ayarları kalıcı olarak siler. Daha önce dışa aktardığınız yedek dosyaları kendi seçtiğiniz yerde (ör. Google Drive) durur; onları da silmek isterseniz o konumdan silmeniz gerekir.
+Bu işlemler randevuları, müşterileri, ödemeleri, fotoğrafları, imzalı formları, notları ve ayarları kalıcı olarak siler. Daha önce dışa aktardığınız yedek dosyaları kendi seçtiğiniz yerde (ör. Google Drive) durur; onları da silmek isterseniz o konumdan silmeniz gerekir.
 
 ## Pro satın alımı
 

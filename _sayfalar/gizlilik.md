@@ -5,7 +5,7 @@ aciklama: Eloran Mini uygulamasının ve mini.eloran.app sitesinin gizlilik poli
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 31 Aralık 2026
+guncelleme: 1 Ocak 2027
 korumali: true
 karsilik: /en/privacy/
 ---
@@ -26,6 +26,7 @@ Aşağıdaki bilgiler, siz girerseniz, yalnızca cihazınızda uygulamanın kend
 - Müşterilerinizin adı, telefon numarası, adresi, doğum günü (gün ve ay), tanıtım mesajı izni, notları ve fotoğrafları
 - Öğrenci gibi kişiler için veli adı ve telefonu
 - Randevular, ödemeler, kaporalar, paketler, giderler ve bekleme listesi
+- Kullanırsanız, müşterilerinizin imzaladığı onam formları: form metni, imza ve imza tarihi
 
 Bu verilere biz erişemeyiz. Android'in bulut yedeği bu uygulama için kapalıdır.
 
@@ -35,7 +36,11 @@ iPhone'da kayıtlarınız, açıksa kendi iCloud yedeğinize dahil olabilir. Tel
 
 Android uygulaması rehber izni istemez. "Rehberden seç" düğmesi telefonunuzun kendi rehber ekranını açar; uygulamaya yalnızca seçtiğiniz kişinin adı ve numarası gelir. Rehberinizin geri kalanını uygulama göremez.
 
-iPhone uygulaması "Rehberden seç" için rehber izni ister. Uygulama yalnızca seçtiğiniz kişinin adını ve numarasını alır.
+iPhone uygulaması da rehber izni istemez; iOS'un kişi seçicisi açılır ve yalnızca seçtiğiniz kişinin adı ve numarası gelir.
+
+## İmzalı onam formları (isteğe bağlı)
+
+Onam formu özelliğini açarsanız müşteriniz yazdığınız metni telefonunuzda okuyup parmağıyla imzalar. Form ve imza müşterinin kaydıyla birlikte telefonunuzda saklanır, bize gönderilmez. İmza yalnızca çizim olarak tutulur; kimlik doğrulamak için kullanılmaz. Yedek dosyası alırsanız formlar ve imzalar da dosyaya girer.
 
 ## Kamera ve fotoğraflar
 
@@ -76,11 +81,11 @@ Uygulama ayrıca güncellemelerden önce ve günde bir kez kendi alanına, telef
 
 ## Satın almalar
 
-Pro satın alımı Google Play veya App Store üzerinden yapılır. Ödeme bilgileriniz bizimle paylaşılmaz; uygulama yalnızca satın alımın yapılıp yapılmadığını ve yeni sürüm olup olmadığını mağazadan öğrenir.
+Pro satın alımı Google Play veya App Store üzerinden yapılır. Ödeme bilgileriniz bizimle paylaşılmaz; uygulama yalnızca satın alımın yapılıp yapılmadığını ve yeni sürüm olup olmadığını mağazadan öğrenir. iPhone'da ücretsiz denemeyi başlatırsanız denemenin başlangıç tarihini de App Store'dan öğrenir.
 
 ## Müşterilerinizin verileri (KVKK)
 
-Uygulamaya müşteri bilgisi giren işletme, bu veriler için 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında **veri sorumlusudur**. Müşterilerinizin bilgilerini yalnızca randevu amacıyla kaydetmenizi ve talep ettiklerinde silmenizi öneririz. Bir müşteriyi uygulamadan sildiğinizde ona ait randevular, paketler ve fotoğraflar da silinir. Öğrenci gibi 18 yaş altındaki kişilerin bilgilerini kaydediyorsanız velisinin onayını almanız gerekir.
+Uygulamaya müşteri bilgisi giren işletme, bu veriler için 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında **veri sorumlusudur**. Müşterilerinizin bilgilerini yalnızca randevu amacıyla kaydetmenizi ve talep ettiklerinde silmenizi öneririz. Bir müşteriyi uygulamadan sildiğinizde ona ait randevular, paketler, fotoğraflar ve imzalı formlar da silinir. Öğrenci gibi 18 yaş altındaki kişilerin bilgilerini kaydediyorsanız velisinin onayını almanız gerekir.
 
 ## Saklama süresi ve silme
 

@@ -41,8 +41,8 @@
   },
   "deneme_notu": {
     "yer": "Mağaza düğmelerinin altı ([gun] ve [limit] Ayarlar'dan gelir)",
-    "tr": "[gun] gün tüm özellikler ücretsiz. Sonra ayda [limit] randevuya kadar ücretsiz.",
-    "en": "All features free for [gun] days. After that, free for up to [limit] appointments a month."
+    "tr": "Ayda [limit] randevuya kadar ücretsiz. Pro'yu istersen [gun] gün ücretsiz dene.",
+    "en": "Free for up to [limit] appointments a month. Try Pro free for [gun] days if you like."
   },
   "play_var": {
     "yer": "Google Play düğmesi (yayındayken)",
@@ -161,8 +161,8 @@
   },
   "fiyat_dip": {
     "yer": "Fiyat bölümünün altındaki not",
-    "tr": "İlk [gun] gün Pro özellikleri ücretsiz açık; kart bilgisi istenmez. Satın alma Google Play veya App Store üzerinden yapılır.",
-    "en": "Pro features are free for the first [gun] days, no card needed. You buy Pro through Google Play or the App Store."
+    "tr": "Pro'yu istersen [gun] gün ücretsiz dene; süre bitince kendiliğinden ücret alınmaz. Satın alma Google Play veya App Store üzerinden yapılır.",
+    "en": "Try Pro free for [gun] days if you like. You are not charged when the trial ends. You buy Pro through Google Play or the App Store."
   },
   "sss_baslik": {
     "yer": "Sık sorulanlar: başlık",

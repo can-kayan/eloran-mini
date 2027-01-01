@@ -5,7 +5,7 @@ aciklama: Privacy policy of the Eloran Mini app and the mini.eloran.app website.
 menude: false
 altbilgide: true
 sira: 10
-guncelleme: 31 December 2026
+guncelleme: 1 January 2027
 korumali: true
 karsilik: /gizlilik/
 ---
@@ -26,6 +26,7 @@ If you enter it, the following is stored only on your device, in the app's own r
 - Your customers' names, phone numbers, addresses, birthdays (day and month), promotional message consent, notes and photos
 - A parent or guardian's name and phone number, for example for students
 - Appointments, payments, deposits, packages, expenses and the waiting list
+- If you use them, the consent forms your customers sign: the form text, the signature and the date it was signed
 
 We cannot access this data. Android's cloud backup is turned off for this app.
 
@@ -35,7 +36,11 @@ On iPhone, your records may be included in your own iCloud backup if it is turne
 
 The Android app does not ask for the contacts permission. "Pick from contacts" opens your phone's own contacts screen, and the app only receives the name and number of the person you choose. It cannot see the rest of your contacts.
 
-The iPhone app asks for the contacts permission for "Pick from contacts". The app only takes the name and number of the person you choose.
+The iPhone app does not ask for it either; the iOS contact picker opens and the app only receives the name and number of the person you choose.
+
+## Signed consent forms (optional)
+
+If you turn on consent forms, your customer reads the text you wrote on your phone and signs it with a finger. The form and the signature are stored on your phone with the customer's record and are not sent to us. The signature is kept only as a drawing and is not used to verify identity. If you save a backup file, the forms and signatures are included in it.
 
 ## Camera and photos
 
@@ -78,11 +83,11 @@ The app also keeps a copy inside its own space on your phone, before updates and
 
 ## Purchases
 
-Pro is bought through Google Play or the App Store. Your payment details are not shared with us. The app only learns from the store whether the purchase was made and whether a new version is available.
+Pro is bought through Google Play or the App Store. Your payment details are not shared with us. The app only learns from the store whether the purchase was made and whether a new version is available. On iPhone, if you start the free trial, it also learns the trial's start date from the App Store.
 
 ## Your customers' data
 
-The business that enters customer information into the app is responsible for that data. Under the EU and UK GDPR it is the **data controller**, and under the Turkish Personal Data Protection Law No. 6698 (KVKK) it is the "veri sorumlusu". Other countries may have similar rules. We recommend that you record your customers' information only for appointments and delete it when they ask. When you delete a customer in the app, their appointments, packages and photos are deleted too. If you record information about people under 18, such as students, you need the consent of their parent or guardian.
+The business that enters customer information into the app is responsible for that data. Under the EU and UK GDPR it is the **data controller**, and under the Turkish Personal Data Protection Law No. 6698 (KVKK) it is the "veri sorumlusu". Other countries may have similar rules. We recommend that you record your customers' information only for appointments and delete it when they ask. When you delete a customer in the app, their appointments, packages, photos and signed forms are deleted too. If you record information about people under 18, such as students, you need the consent of their parent or guardian.
 
 ## How long data is kept, and deletion
 

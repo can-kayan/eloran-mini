@@ -5,7 +5,7 @@ aciklama: How to delete your data in Eloran Mini.
 menude: false
 altbilgide: true
 sira: 20
-guncelleme: 24 December 2026
+guncelleme: 1 January 2027
 korumali: true
 karsilik: /veri-silme/
 ---
@@ -18,14 +18,14 @@ karsilik: /veri-silme/
 2. Tap the customer you want to delete.
 3. Tap **Delete customer** at the bottom and confirm.
 
-The customer's appointments, packages and photos are permanently deleted with them.
+The customer's appointments, packages, photos and signed forms are permanently deleted with them.
 
 ## Delete all data
 
 - **Android:** Settings > Apps > Eloran Mini > Storage > **Clear data**, or uninstall the app.
 - **iPhone:** Press and hold the app icon > **Delete App**.
 
-This permanently deletes appointments, customers, payments, photos, notes and settings. Backup files you exported earlier stay where you saved them (for example Google Drive). If you want to delete those too, delete them there.
+This permanently deletes appointments, customers, payments, photos, signed forms, notes and settings. Backup files you exported earlier stay where you saved them (for example Google Drive). If you want to delete those too, delete them there.
 
 ## Your Pro purchase
 

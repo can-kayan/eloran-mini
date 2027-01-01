@@ -19,7 +19,7 @@ Eloran Mini, randevu, müşteri ve kazanç kayıtlarınızı telefonunuzda tutma
 ## Ücretsiz sürüm, deneme ve Pro
 
 - Ücretsiz sürüm ayda {{ a.ucretsiz_limit }} randevuya kadar kullanılabilir.
-- Uygulamayı ilk açtığınızda {{ a.deneme_gun }} gün boyunca Pro özellikleri ücretsiz açıktır. Deneme otomatik olarak ücretli bir satın alıma dönüşmez.
+- Pro özelliklerini isterseniz bir kez, {{ a.deneme_gun }} gün boyunca ücretsiz deneyebilirsiniz. Deneme kendiliğinden başlamaz, siz başlatırsınız; süre bitince uygulama ücretsiz sürüme döner. Deneme otomatik olarak ücretli bir satın alıma dönüşmez.
 - Pro, **tek seferlik** bir uygulama içi satın alımdır; abonelik değildir ve yenilenmez.
 - Satın alma, iade ve ödeme işlemleri Google Play veya App Store tarafından, kendi koşullarına göre yürütülür. İade talepleri için ilgili mağazanın iade sürecini kullanabilirsiniz.
 

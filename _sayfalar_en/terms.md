@@ -19,7 +19,7 @@ Eloran Mini is an appointment book app that helps you keep your appointments, cu
 ## Free version, trial and Pro
 
 - The free version can be used for up to {{ a.ucretsiz_limit }} appointments a month.
-- When you first open the app, Pro features are free for {{ a.deneme_gun }} days. The trial does not turn into a paid purchase by itself.
+- If you like, you can try the Pro features free once, for {{ a.deneme_gun }} days. The trial does not start by itself, you start it, and when it ends the app returns to the free version. The trial does not turn into a paid purchase by itself.
 - Pro is a **one-time** in-app purchase. It is not a subscription and does not renew.
 - Purchases, refunds and payments are handled by Google Play or the App Store under their own terms. For a refund, use the refund process of the store you bought from.
 
