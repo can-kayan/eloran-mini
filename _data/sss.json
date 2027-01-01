@@ -21,7 +21,7 @@
   },
   {
     "soru": "Widget'ı ana ekrana nasıl eklerim?",
-    "cevap": "Uygulamada Menü > Ana ekran widgetleri bölümünü aç ve \"Ana ekrana ekle\" düğmesine dokun. Telefonun ana ekranında boş bir yere uzun basıp listeden Eloran Mini'yi de seçebilirsin."
+    "cevap": "Widget'lar Android telefonlarda var. Uygulamada Menü > Ana ekran widgetleri bölümünü aç ve \"Ana ekrana ekle\" düğmesine dokun. Telefonun ana ekranında boş bir yere uzun basıp listeden Eloran Mini'yi de seçebilirsin."
   },
   {
     "soru": "Ekibim var, birden fazla çalışanla kullanabilir miyim?",
@@ -29,6 +29,6 @@
   },
   {
     "soru": "Pro satın alımımı yeni telefona taşıyabilir miyim?",
-    "cevap": "Evet. Aynı Google hesabıyla giriş yaptığın telefonda Pro ekranındaki \"Satın alımı geri yükle\" düğmesiyle Pro yeniden açılır."
+    "cevap": "Evet. Satın aldığın Google ya da Apple hesabıyla giriş yaptığın telefonda Pro ekranındaki \"Satın alımı geri yükle\" düğmesiyle Pro yeniden açılır."
   }
 ]

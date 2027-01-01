@@ -21,7 +21,7 @@
   },
   {
     "soru": "How do I add a widget?",
-    "cevap": "In the app, open Menu > Home screen widgets and tap \"Add to home screen\". You can also press and hold an empty spot on your home screen and pick Eloran Mini from the list."
+    "cevap": "Widgets are available on Android phones. In the app, open Menu > Home screen widgets and tap \"Add to home screen\". You can also press and hold an empty spot on your home screen and pick Eloran Mini from the list."
   },
   {
     "soru": "I have a team. Can several people use it?",
@@ -29,6 +29,6 @@
   },
   {
     "soru": "Can I move my Pro purchase to a new phone?",
-    "cevap": "Yes. On a phone signed in to the same Google account, tap \"Restore purchase\" on the Pro screen and Pro opens again."
+    "cevap": "Yes. On a phone signed in to the Google or Apple account you bought it with, tap \"Restore purchase\" on the Pro screen and Pro opens again."
   }
 ]

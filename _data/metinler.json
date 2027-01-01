@@ -131,8 +131,8 @@
   },
   "ucretsiz_liste": {
     "yer": "Ücretsiz sürümdekiler (her satır bir madde)",
-    "tr": "Ayda [limit] randevu\nWhatsApp hatırlatma ve onay mesajı\n7 ana ekran widget'ı\nMüşteri geçmişi ve notlar\nÖdenmeyen, kapora ve borç takibi\nGünlük, haftalık, aylık ve yıllık gelir\nExcel, PDF ve fotoğraftan içe aktarma\nYedek dosyası ve uygulama kilidi",
-    "en": "[limit] appointments a month\nWhatsApp reminders and confirmations\n7 home screen widgets\nCustomer history and notes\nUnpaid, deposit and balance tracking\nDaily, weekly, monthly and yearly income\nImport from Excel, PDF and photos\nBackup file and app lock"
+    "tr": "Ayda [limit] randevu\nWhatsApp hatırlatma ve onay mesajı\n7 ana ekran widget'ı (Android)\nMüşteri geçmişi ve notlar\nÖdenmeyen, kapora ve borç takibi\nGünlük, haftalık, aylık ve yıllık gelir\nExcel'den, Android'de PDF ve fotoğraftan da içe aktarma\nYedek dosyası ve uygulama kilidi",
+    "en": "[limit] appointments a month\nWhatsApp reminders and confirmations\n7 home screen widgets (Android)\nCustomer history and notes\nUnpaid, deposit and balance tracking\nDaily, weekly, monthly and yearly income\nImport from Excel, and on Android from PDF and photos\nBackup file and app lock"
   },
   "tek_sefer": {
     "yer": "Pro rozeti",
@@ -156,8 +156,8 @@
   },
   "pro_liste": {
     "yer": "Pro sürümdekiler (her satır bir madde)",
-    "tr": "Ücretsiz sürümdeki her şey\nSınırsız randevu\nÖdeme türüne göre rapor, gider ve net kazanç\nPaket ve seans takibi\nMüşteri fotoğrafları\nBekleme listesi ve geri çağırma\nSesle randevu\nHer gece otomatik yedek, Excel ve PDF rapor",
-    "en": "Everything in the free version\nUnlimited appointments\nReports by payment type, expenses and net income\nPackages and sessions\nCustomer photos\nWaiting list and win-back messages\nVoice booking\nAutomatic nightly backup, Excel and PDF reports"
+    "tr": "Ücretsiz sürümdeki her şey\nSınırsız randevu\nÖdeme türüne göre rapor, gider ve net kazanç\nPaket ve seans takibi\nMüşteri fotoğrafları\nBekleme listesi ve geri çağırma\nSesle randevu\nExcel ve PDF rapor\nAndroid'de her gece otomatik yedek",
+    "en": "Everything in the free version\nUnlimited appointments\nReports by payment type, expenses and net income\nPackages and sessions\nCustomer photos\nWaiting list and win-back messages\nVoice booking\nExcel and PDF reports\nAutomatic nightly backup on Android"
   },
   "fiyat_dip": {
     "yer": "Fiyat bölümünün altındaki not",
@@ -271,8 +271,8 @@
   },
   "widget_alt": {
     "yer": "Widget sahnesi: alt metin",
-    "tr": "Yedi widget var. Birini seç, telefonda göstereyim.",
-    "en": "There are seven widgets. Pick one to see it on the phone."
+    "tr": "Android'de yedi widget var. Birini seç, telefonda göstereyim.",
+    "en": "There are seven widgets on Android. Pick one to see it on the phone."
   },
   "widget_boyut": {
     "yer": "Widget sahnesi: boyut notu",

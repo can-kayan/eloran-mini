@@ -47,15 +47,17 @@ Onam formu özelliğini açarsanız müşteriniz yazdığınız metni telefonunu
 Kamera iznini yalnızca siz fotoğraf çekmek istediğinizde kullanırız:
 
 - **Müşteri fotoğrafı:** Eklediğiniz fotoğraf cihazınızda saklanır. Yedek dosyası alırsanız fotoğraflar da dosyaya girer.
-- **Fotoğraftan içe aktarma:** Randevu defterinizin veya fiyat listenizin fotoğrafı ya da PDF dosyası cihazınızda okunur, uygulama kayıtlarına eklenmez. Yalnızca onayladığınız müşteri, randevu ve hizmet bilgileri kaydedilir.
+- **Fotoğraftan içe aktarma (yalnızca Android):** Randevu defterinizin veya fiyat listenizin fotoğrafı ya da PDF dosyası cihazınızda okunur, uygulama kayıtlarına eklenmez. Yalnızca onayladığınız müşteri, randevu ve hizmet bilgileri kaydedilir.
 
 ## Google ML Kit (fotoğraftan yazı okuma)
 
-Fotoğraf ve PDF'lerdeki yazıyı cihazınızda Google'ın ML Kit bileşeni okur. Google'ın açıklamasına göre görüntüler ve okunan yazılar Google'a gönderilmez. ML Kit ise tanılama ve kullanım analizi için Google'a şunları gönderebilir: telefonun üreticisi, modeli ve Android sürümü; uygulamanın adı ve sürümü; işlem süresi, veri boyutu ve hata kodları; kişiyi tanımlamak için kullanılmayan, kuruluma özel bir kimlik. Bu bilgiler şifreli iletilir. Bu bilgileri biz almayız ve göremeyiz. Ayrıntılar: [ML Kit koşulları ve gizlilik](https://developers.google.com/ml-kit/terms).
+Bu bölüm yalnızca Android uygulaması içindir. Fotoğraf ve PDF'lerdeki yazıyı cihazınızda Google'ın ML Kit bileşeni okur. Google'ın açıklamasına göre görüntüler ve okunan yazılar Google'a gönderilmez. ML Kit ise tanılama ve kullanım analizi için Google'a şunları gönderebilir: telefonun üreticisi, modeli ve Android sürümü; uygulamanın adı ve sürümü; işlem süresi, veri boyutu ve hata kodları; kişiyi tanımlamak için kullanılmayan, kuruluma özel bir kimlik. Bu bilgiler şifreli iletilir. Bu bilgileri biz almayız ve göremeyiz. Ayrıntılar: [ML Kit koşulları ve gizlilik](https://developers.google.com/ml-kit/terms).
 
 ## Sesle randevu
 
-"Sesle randevu"yu kullandığınızda telefonunuzun kendi ses tanıma uygulaması (ör. Google veya Samsung) açılır ve konuşmanızı yazıya çevirir. Uygulamamızın mikrofon izni yoktur; yalnızca ortaya çıkan cümleyi alır. Ses tanıma uygulaması sesinizi kendi gizlilik politikasına göre işler ve internet kullanabilir.
+Android'de "Sesle randevu"yu kullandığınızda telefonunuzun kendi ses tanıma uygulaması (ör. Google veya Samsung) açılır ve konuşmanızı yazıya çevirir. Uygulamamızın mikrofon izni yoktur; yalnızca ortaya çıkan cümleyi alır. Ses tanıma uygulaması sesinizi kendi gizlilik politikasına göre işler ve internet kullanabilir.
+
+iPhone'da cümleyi yazar ya da klavyenin mikrofonuyla söylersiniz. Sesinizi iPhone'un kendi dikte özelliği yazıya çevirir; uygulama yalnızca ortaya çıkan cümleyi alır.
 
 ## Bildirimler ve uygulama kilidi
 
@@ -75,7 +77,7 @@ Mesajlar uygulamanın kayıtlarına yazılmaz ve cihaz dışına gönderilmez. �
 
 "Yedek al" özelliği verilerinizi bir dosyaya kaydeder. Bu dosyayı nereye göndereceğinizi (ör. Google Drive, e-posta, WhatsApp) siz seçersiniz; yedek dosyası sizin kontrolünüzdedir.
 
-"Otomatik gece yedeği"ni (Pro) açarsanız uygulama her gece seçtiğiniz klasöre bir yedek yazar ve son 7 dosyayı tutar. O klasörü bir bulut uygulaması eşitliyorsa dosya o hizmete de gider. Yedek dosyaları şifreli değildir; müşteri bilgisi içerdiği için güvenli bir yerde saklayın.
+Android'de "Otomatik gece yedeği"ni (Pro) açarsanız uygulama her gece seçtiğiniz klasöre bir yedek yazar ve son 7 dosyayı tutar. O klasörü bir bulut uygulaması eşitliyorsa dosya o hizmete de gider. Yedek dosyaları şifreli değildir; müşteri bilgisi içerdiği için güvenli bir yerde saklayın.
 
 Uygulama ayrıca güncellemelerden önce ve günde bir kez kendi alanına, telefonunuzun içinde bir kopya alır. Bu kopyalar telefondan çıkmaz ve uygulama silinince silinir.
 

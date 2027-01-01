@@ -47,15 +47,17 @@ If you turn on consent forms, your customer reads the text you wrote on your pho
 We use the camera permission only when you choose to take a photo:
 
 - **Customer photo:** A photo you add is stored on your device. If you save a backup file, photos are included in it.
-- **Import from a photo:** A photo of your appointment book or price list, or a PDF file, is read on your device and is not added to the app's records. Only the customers, appointments and services you confirm are saved.
+- **Import from a photo (Android only):** A photo of your appointment book or price list, or a PDF file, is read on your device and is not added to the app's records. Only the customers, appointments and services you confirm are saved.
 
 ## Google ML Kit (reading text from photos)
 
-Text in photos and PDFs is read on your device by Google's ML Kit component. According to Google, the images and the text read from them are not sent to Google. For diagnostics and usage analytics, ML Kit may send Google the following: the phone's manufacturer, model and Android version; the app's name and version; processing time, data size and error codes; and an identifier specific to the installation that is not used to identify a person. This information is encrypted in transit. We do not receive it and cannot see it. Details: [ML Kit terms and privacy](https://developers.google.com/ml-kit/terms).
+This section applies to the Android app only. Text in photos and PDFs is read on your device by Google's ML Kit component. According to Google, the images and the text read from them are not sent to Google. For diagnostics and usage analytics, ML Kit may send Google the following: the phone's manufacturer, model and Android version; the app's name and version; processing time, data size and error codes; and an identifier specific to the installation that is not used to identify a person. This information is encrypted in transit. We do not receive it and cannot see it. Details: [ML Kit terms and privacy](https://developers.google.com/ml-kit/terms).
 
 ## Voice booking
 
-When you use "Voice booking", your phone's own speech recognition app (for example Google's or Samsung's) opens and turns your speech into text. Our app has no microphone permission and only receives the resulting sentence. The speech recognition app handles your voice under its own privacy policy and may use the internet.
+On Android, when you use "Voice booking", your phone's own speech recognition app (for example Google's or Samsung's) opens and turns your speech into text. Our app has no microphone permission and only receives the resulting sentence. The speech recognition app handles your voice under its own privacy policy and may use the internet.
+
+On iPhone you type the sentence or say it with the keyboard's microphone. The iPhone's own dictation turns your speech into text, and the app only receives the resulting sentence.
 
 ## Notifications and app lock
 
@@ -77,7 +79,7 @@ Messages are not written to the app's records and are not sent off the device. I
 
 "Back up now" saves your data to a file. You choose where that file goes (for example Google Drive, email or WhatsApp), and the backup file is under your control.
 
-If you turn on "Automatic nightly backup" (Pro), the app writes a backup every night to the folder you chose and keeps the last 7 files. If a cloud app syncs that folder, the file also goes to that service. Backup files are not encrypted. They contain customer information, so keep them somewhere safe.
+On Android, if you turn on "Automatic nightly backup" (Pro), the app writes a backup every night to the folder you chose and keeps the last 7 files. If a cloud app syncs that folder, the file also goes to that service. Backup files are not encrypted. They contain customer information, so keep them somewhere safe.
 
 The app also keeps a copy inside its own space on your phone, before updates and once a day. These copies never leave the phone and are deleted with the app.
 
