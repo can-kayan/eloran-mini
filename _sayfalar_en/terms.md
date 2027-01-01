@@ -25,7 +25,7 @@ Eloran Mini is an appointment book app that helps you keep your appointments, cu
 
 ## Responsibility for your data
 
-Because data is stored only on your device, it can be lost if the phone is lost or broken, or if the app is deleted. With Pro you can save backups. Making backups and keeping the backup file safe is your responsibility. Your business is responsible, as data controller, for the customer information you record in the app under the data protection law that applies to you, such as the GDPR or KVKK.
+Because data is stored only on your device, it can be lost if the phone is lost or broken, or if the app is deleted. Saving a backup file is free. On Android, Pro also offers an automatic nightly backup. Making backups and keeping the backup file safe is your responsibility. Your business is responsible, as data controller, for the customer information you record in the app under the data protection law that applies to you, such as the GDPR or KVKK.
 
 ## WhatsApp and other third-party apps
 

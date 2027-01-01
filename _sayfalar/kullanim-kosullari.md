@@ -25,7 +25,7 @@ Eloran Mini, randevu, müşteri ve kazanç kayıtlarınızı telefonunuzda tutma
 
 ## Verilerinizin sorumluluğu
 
-Veriler yalnızca cihazınızda saklandığı için, telefonun kaybolması, bozulması veya uygulamanın silinmesi hâlinde veriler kaybolabilir. Pro ile yedek alabilirsiniz; yedek almak ve yedek dosyasını korumak sizin sorumluluğunuzdadır. Uygulamaya kaydettiğiniz müşteri bilgileri için KVKK kapsamında veri sorumlusu işletmenizdir.
+Veriler yalnızca cihazınızda saklandığı için, telefonun kaybolması, bozulması veya uygulamanın silinmesi hâlinde veriler kaybolabilir. Yedek dosyası almak ücretsizdir; Android'de Pro ile otomatik gece yedeğini de açabilirsiniz. Yedek almak ve yedek dosyasını korumak sizin sorumluluğunuzdadır. Uygulamaya kaydettiğiniz müşteri bilgileri için KVKK kapsamında veri sorumlusu işletmenizdir.
 
 ## WhatsApp ve üçüncü taraf uygulamalar
 
