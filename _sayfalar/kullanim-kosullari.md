@@ -5,7 +5,7 @@ aciklama: Eloran Mini uygulamasının kullanım koşulları.
 menude: false
 altbilgide: true
 sira: 30
-guncelleme: 24 Aralık 2026
+guncelleme: 1 Ocak 2027
 korumali: true
 karsilik: /en/terms/
 ---

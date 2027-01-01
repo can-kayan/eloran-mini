@@ -5,7 +5,7 @@ aciklama: Terms of use of the Eloran Mini app.
 menude: false
 altbilgide: true
 sira: 30
-guncelleme: 24 December 2026
+guncelleme: 1 January 2027
 korumali: true
 karsilik: /kullanim-kosullari/
 ---
