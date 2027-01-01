@@ -2,7 +2,7 @@
 
 Eloran Mini tanıtım sitesi. GitHub Pages bu depoyu Jekyll ile kendisi derler; ayrıca bir derleme adımı yoktur.
 
-- `_data/ayarlar.json` mağaza bağlantıları, fiyatlar, destek e-postası
+- `_data/ayarlar.json` mağaza bağlantıları, fiyatlar, destek e-postası. `lansman_bitis` (yıl-ay-gün) günü Türkiye saatiyle 00:00'da lansman fiyatı kendiliğinden kalkar (`assets/js/lansman.js`); duyuruda `[lansman]...[/lansman]` arasına yazılan cümle de onunla kalkar
 - `_data/duyurular.json`, `_data/ozellikler.json`, `_data/sss.json` ana sayfa içerikleri (`_en` ile bitenler İngilizcesi)
 - `_data/metinler.json` menüdeki ve sayfalardaki diğer yazılar, Türkçe ve İngilizce
 - `_data/tanitim.json` ana sayfadaki widget, menü ve meslek listeleri; `_data/widget.json` telefondaki örnek gün (uygulamanın kendi çıktısı)

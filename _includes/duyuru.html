@@ -4,7 +4,14 @@
 <article class="duyuru{% if d.one_cikan %} one-cikan{% endif %}" id="d-{{ d.id }}">
   <time datetime="{{ d.tarih }}">{% if dil == "en" %}{{ d.tarih | date: "%-d %B %Y" }}{% else %}{{ d.tarih | date: "%d.%m.%Y" }}{% endif %}</time>
   <h3>{{ d_baslik | escape }}</h3>
+  {%- if d_metin contains "[lansman]" %}{% comment %} [lansman]...[/lansman] arası yalnızca lansman süresince görünür {% endcomment %}
+  {%- assign p = d_metin | split: "[lansman]" %}{% assign q = p[1] | split: "[/lansman]" %}{% capture sade %}{{ p[0] }}{{ q[1] }}{% endcapture %}{% capture tam %}{{ p[0] }}{{ q[0] }}{{ q[1] }}{% endcapture %}
+  {%- assign l = site.data.ayarlar %}
+  <div class="duyuru-metin"{% if l.lansman_aktif %} data-lansman="{{ l.lansman_bitis | escape }}"{% endif %}>{{ sade | strip | markdownify }}{% if l.lansman_aktif %}<template>{{ tam | markdownify }}</template>{% endif %}</div>
+  <script src="{{ '/assets/js/lansman.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {%- else %}
   <div class="duyuru-metin">{{ d_metin | markdownify }}</div>
+  {%- endif %}
   {%- if d.link and d.link != "" %}
   <a class="duyuru-link" href="{{ d.link | escape }}">{% if d_yazi and d_yazi != "" %}{{ d_yazi | escape }}{% else %}{{ m.duyuru_devam[dil] | escape }}{% endif %} →</a>
   {%- endif %}

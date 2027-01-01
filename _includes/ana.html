@@ -124,8 +124,9 @@
       <p class="tutar tutar-yazi">{{ m.fiyat_magazada[dil] | escape }}</p>
       <p class="not">{{ m.fiyat_magazada_not[dil] | escape }}</p>
       {%- elsif a.lansman_aktif and lansman and lansman != "" %}
-      <p class="tutar"><s>{{ fiyat | escape }}</s> {{ lansman | escape }}</p>
-      <p class="not">{{ m.lansman_notu[dil] | escape }}</p>
+      <div data-lansman="{{ a.lansman_bitis | escape }}"><p class="tutar">{{ fiyat | escape }}</p><template><p class="tutar"><s>{{ fiyat | escape }}</s> {{ lansman | escape }}</p>
+      <p class="not">{{ m.lansman_notu[dil] | escape }}</p></template></div>
+      <script src="{{ '/assets/js/lansman.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
       {%- else %}
       <p class="tutar">{{ fiyat | escape }}</p>
       {%- endif %}
